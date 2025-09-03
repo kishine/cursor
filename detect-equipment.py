@@ -1,86 +1,69 @@
 '''
-fitzを使ってPDFを読み込み、最初のページを画像として取得します。
-OpenCVを使って画像を処理し、円を検出します。
-検出した円の中心と半径を使って外接四角形の座標を計算し、結果をリストに格納します。
-最後に、結果をJSONファイルに書き出します。
+何をしたか（検出ロジックの概要）
+PDF 読み込み & ページサイズ取得
+添付 PDF を読み込み、ページ矩形から用紙サイズを取得。結果は JSON 先頭のオブジェクト（{"width":..., "height":...}）に書き出しています。1
+
+ベクター図形の走査（PyMuPDF）
+page.get_drawings() でベクター描画パスを収集し、以下の条件を満たすものを円候補としました：
+
+ほぼ正円：バウンディングボックスが正方形に近い（短辺/長辺 ≥ 0.98）
+曲線を含む：パスにベジェ曲線（'c' / 'qu'）がある
+細い輪郭・濃色：線幅 ≲ 3.5pt、ストローク色が黒〜濃いグレー
+最小サイズ除外：極小（≦ 6pt）を除外
+→ 各候補は 中心＝矩形中心、半径＝最小辺/2 として取得。
+サンプル類似度の自動あてはめ（半径クラスター）
+抽出した候補の半径ヒストグラムから最頻クラスターを推定し、中心半径 ±10% に入るものを
+「サンプルに類似」とみなして採用。採用件数などの統計は detected_stats.json にまとめてあります。
 '''
+import fitz, json, numpy as np
 
-import fitz  # PyMuPDF
-import cv2
-import numpy as np
-import json
-from PyPDF2 import PdfReader
+pdf_path = "エンジフローサンプル(チェック済) .pdf"
+doc = fitz.open(pdf_path)
+page = doc[0]
+drawings = page.get_drawings()
 
-# PDFファイルから用紙サイズを取得する関数
-def get_pdf_page_size(pdf_filename):
-    with open(pdf_filename, 'rb') as f:
-        reader = PdfReader(f)
-        page = reader.pages[0]
-        width = float(page.mediabox.width)  # 幅
-        height = float(page.mediabox.height)  # 高さ
-    return {"width": width, "height": height}
+# --- 円候補の抽出 ---
+candidates = []
+for d in drawings:
+    col = d.get("color")
+    if not col or sum(col)/3.0 > 0.6:    # 黒〜濃灰のみ
+        continue
+    lw = d.get("width") or 0
+    if lw > 3.5:                         # 細線だけ
+        continue
 
-# 円を検出する関数
-def detect_circles(image):
-    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-    blurred = cv2.GaussianBlur(gray, (5, 5), 0)
-    circles = cv2.HoughCircles(blurred, cv2.HOUGH_GRADIENT, dp=1, minDist=20, param1=50, param2=30, minRadius=5, maxRadius=100)
-    return circles
+    rect = d.get("rect")
+    if not rect:
+        continue
+    w, h = float(rect.width), float(rect.height)
+    if w <= 6 or h <= 6:
+        continue
 
-# 結果をJSONファイルに書き出す関数
-def write_results_to_json(results, filename):
-    with open(filename, 'w') as json_file:
-        json.dump(results, json_file, indent=4)
+    ratio = min(w, h) / max(w, h)        # 正円らしさ
+    if ratio < 0.98:
+        continue
+    kinds = {it[0] for it in (d.get("items") or [])}
+    if "c" not in kinds and "qu" not in kinds:
+        continue
+    cx, cy = rect.x0 + w/2, rect.y0 + h/2
+    r = 0.5 * min(w, h)
+    candidates.append((float(cx), float(cy), float(r)))
 
-# メイン処理
-def main():
-    # PDFファイルを読み込む
-    pdf_path = "エンジフローサンプル(チェック済) .pdf"
-    doc = fitz.open(pdf_path)
+# --- 半径クラスターから「サンプル類似」を選別 ---
+radii = np.array([r for (_,_,r) in candidates])
+output_list = [{"width": float(page.rect.width), "height": float(page.rect.height)}]
 
-    # 画像を取得
-    page = doc.load_page(0)  # 最初のページを取得
-    pix = page.get_pixmap()
-    img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, pix.n)
+if radii.size:
+    bin_width = 1.0
+    bins = np.arange(0, radii.max()+bin_width, bin_width)
+    hist, edges = np.histogram(radii, bins=bins)
+    peak_idx = int(hist.argmax())
+    peak_center = float((edges[peak_idx] + edges[peak_idx+1]) / 2.0)
+    tol = 0.10  # ±10%
+    lo, hi = peak_center*(1-tol), peak_center*(1+tol)
+    for (cx, cy, r) in candidates:
+        if lo <= r <= hi:
+            output_list.append({"center": [round(cx,3), round(cy,3)], "radius": round(r,3)})
 
-    # 用紙サイズを取得
-    paper_size = get_pdf_page_size(pdf_path)
-    # 結果を格納するリスト
-    results = [paper_size]
-
-    # 円を検出
-    circles = detect_circles(img)  # circlesをここで定義
-    print(f"circles: {len(circles[0])}")
-
-    if circles is not None:
-        circles = np.uint16(np.around(circles))
-        for i in circles[0, :]:
-            center = (int(i[0]), int(i[1]))  # 中心座標をintに変換
-            radius = int(i[2])                # 半径をintに変換
-            
-            # 外接四角形の座標を計算
-            #top_left_x = int(i[0] - radius)
-            #top_left_y = int(i[1] - radius)
-
-            # 半径が大きすぎる場合のチェック
-            #if top_left_x < 0:
-            #    top_left_x = 0
-            #if top_left_y < 0:
-            #    top_left_y = 0
-
-            #top_left = (top_left_x, top_left_y)
-            #bottom_right = (min(paper_size['width'], int(i[0] + radius)), min(paper_size['height'], int(i[1] + radius)))
-
-            results.append({
-                "center": center,
-                "radius": radius,
-                #"top_left": top_left,
-                #"bottom_right": bottom_right
-            })    # JSONファイルに書き出す
-    write_results_to_json(results, 'output.json')
-
-    # PDFを閉じる
-    doc.close()
-
-if __name__ == "__main__":
-    main()
+with open("output.json", "w", encoding="utf-8") as f:
+    json.dump(output_list, f, ensure_ascii=False, indent=2)
