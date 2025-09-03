@@ -1,6 +1,8 @@
 import os, json, re, zipfile
 from PIL import Image
 import pytesseract
+pytesseract.pytesseract.tesseract_cmd = "C:\\Users\\A92018\\AppData\\Local\\programs\\Tesseract-OCR\\tesseract.exe"
+# https://digi.bib.uni-mannheim.de/tesseract/
 
 # 設定
 ZIP_PATH = "roi_crops_centered_v2.zip"

@@ -1,69 +1,80 @@
-'''
-何をしたか（検出ロジックの概要）
-PDF 読み込み & ページサイズ取得
-添付 PDF を読み込み、ページ矩形から用紙サイズを取得。結果は JSON 先頭のオブジェクト（{"width":..., "height":...}）に書き出しています。1
+import fitz, os
+from pathlib import Path
+import numpy as np, json, zipfile
 
-ベクター図形の走査（PyMuPDF）
-page.get_drawings() でベクター描画パスを収集し、以下の条件を満たすものを円候補としました：
+pdf_path = 'エンジフローサンプル(チェック済) .pdf'
+assert os.path.exists(pdf_path)
+page = fitz.open(pdf_path)[0]
 
-ほぼ正円：バウンディングボックスが正方形に近い（短辺/長辺 ≥ 0.98）
-曲線を含む：パスにベジェ曲線（'c' / 'qu'）がある
-細い輪郭・濃色：線幅 ≲ 3.5pt、ストローク色が黒〜濃いグレー
-最小サイズ除外：極小（≦ 6pt）を除外
-→ 各候補は 中心＝矩形中心、半径＝最小辺/2 として取得。
-サンプル類似度の自動あてはめ（半径クラスター）
-抽出した候補の半径ヒストグラムから最頻クラスターを推定し、中心半径 ±10% に入るものを
-「サンプルに類似」とみなして採用。採用件数などの統計は detected_stats.json にまとめてあります。
-'''
-import fitz, json, numpy as np
-
-pdf_path = "エンジフローサンプル(チェック済) .pdf"
-doc = fitz.open(pdf_path)
-page = doc[0]
+# Detect circles (same logic)
 drawings = page.get_drawings()
-
-# --- 円候補の抽出 ---
-candidates = []
+selected=[]
 for d in drawings:
-    col = d.get("color")
-    if not col or sum(col)/3.0 > 0.6:    # 黒〜濃灰のみ
+    col = d.get('color')
+    if not col or sum(col)/3.0 > 0.6:
         continue
-    lw = d.get("width") or 0
-    if lw > 3.5:                         # 細線だけ
+    lw = d.get('width') or 0
+    if lw > 3.5:
         continue
-
-    rect = d.get("rect")
+    rect = d.get('rect')
     if not rect:
         continue
-    w, h = float(rect.width), float(rect.height)
-    if w <= 6 or h <= 6:
-        continue
+    w=float(rect.width); h=float(rect.height)
+    if w<=6 or h<=6: continue
+    ratio=min(w,h)/max(w,h)
+    if ratio<0.98: continue
+    kinds={it[0] for it in (d.get('items') or [])}
+    if 'c' not in kinds and 'qu' not in kinds: continue
+    selected.append((rect.x0 + w/2, rect.y0 + h/2, 0.5*min(w,h)))
 
-    ratio = min(w, h) / max(w, h)        # 正円らしさ
-    if ratio < 0.98:
-        continue
-    kinds = {it[0] for it in (d.get("items") or [])}
-    if "c" not in kinds and "qu" not in kinds:
-        continue
-    cx, cy = rect.x0 + w/2, rect.y0 + h/2
-    r = 0.5 * min(w, h)
-    candidates.append((float(cx), float(cy), float(r)))
-
-# --- 半径クラスターから「サンプル類似」を選別 ---
-radii = np.array([r for (_,_,r) in candidates])
-output_list = [{"width": float(page.rect.width), "height": float(page.rect.height)}]
-
+# Dominant radius ±10%
+radii=np.array([r for _,_,r in selected])
 if radii.size:
-    bin_width = 1.0
-    bins = np.arange(0, radii.max()+bin_width, bin_width)
-    hist, edges = np.histogram(radii, bins=bins)
-    peak_idx = int(hist.argmax())
-    peak_center = float((edges[peak_idx] + edges[peak_idx+1]) / 2.0)
-    tol = 0.10  # ±10%
-    lo, hi = peak_center*(1-tol), peak_center*(1+tol)
-    for (cx, cy, r) in candidates:
-        if lo <= r <= hi:
-            output_list.append({"center": [round(cx,3), round(cy,3)], "radius": round(r,3)})
+    bins=np.arange(0, radii.max()+1, 1.0)
+    hist,edges=np.histogram(radii, bins=bins)
+    idx=int(hist.argmax())
+    peak=(edges[idx]+edges[idx+1])/2
+    lo,hi=peak*0.9, peak*1.1
+    selected=[(cx,cy,r) for (cx,cy,r) in selected if lo<=r<=hi]
 
-with open("output.json", "w", encoding="utf-8") as f:
-    json.dump(output_list, f, ensure_ascii=False, indent=2)
+# Centered pads logic as user preferred
+out_dir = Path('roi_crops_centered_v2')
+out_dir.mkdir(exist_ok=True)
+zoom=2.0
+meta=[]
+
+for i,(cx,cy,r) in enumerate(selected, start=1):
+    base = 1.4*r
+    line_h = 0.60*r
+    char_w = 0.50*r
+
+    left_old  = base + 1.0*char_w
+    right_old = base + 1.0*char_w + 1.2*r
+    half_w = 0.5*(left_old + right_old)
+
+    left_pad  = half_w
+    right_pad = half_w
+    top_pad   = base + 4.0*line_h
+    bottom_pad= base + 0.5*line_h
+
+    rect = fitz.Rect(cx-left_pad, cy-top_pad, cx+right_pad, cy+bottom_pad) & page.rect
+    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=rect, alpha=False)
+    fn = out_dir / f'circle_{i:02d}.png'
+    pix.save(str(fn))
+    meta.append({
+        'index': i,
+        'center': [round(cx,3), round(cy,3)],
+        'radius': round(r,3),
+        'pads': {'left':round(left_pad,3),'right':round(right_pad,3),'top':round(top_pad,3),'bottom':round(bottom_pad,3)},
+        'clip_rect': [round(rect.x0,3), round(rect.y0,3), round(rect.x1,3), round(rect.y1,3)]
+    })
+
+with open('roi_crops_centered_v2_meta.json','w', encoding='utf-8') as f:
+    json.dump({'count': len(selected), 'items': meta}, f, ensure_ascii=False, indent=2)
+
+zip_path = Path('roi_crops_centered_v2.zip')
+with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as z:
+    for p in sorted(out_dir.glob('*.png')):
+        z.write(p, arcname=p.name)
+
+{'count': len(selected), 'zip': str(zip_path), 'meta': 'roi_crops_centered_v2_meta.json'}
