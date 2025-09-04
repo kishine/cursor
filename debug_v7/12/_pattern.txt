@@ -1,0 +1,3 @@
+pattern=P3
+hline_score=1.000
+desc_h_in_r=0.700

@@ -1,0 +1,398 @@
+[
+  {
+    "width": 2384.0,
+    "height": 1684.0
+  },
+  {
+    "center": [
+      951.63,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10043",
+    "description": "vU.OMPFO ZTh\\",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 16.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 57.5
+      }
+    }
+  },
+  {
+    "center": [
+      1073.07,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10043E",
+    "description": "<U.OMPFO ZTh\\",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 72.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0,
+        "tail_salvaged": {
+          "letter": "E",
+          "conf": 67.0
+        }
+      },
+      "desc": {
+        "conf": 45.0
+      }
+    }
+  },
+  {
+    "center": [
+      1000.23,
+      388.27
+    ],
+    "radius": 12.15,
+    "tag": "1FIK10434A",
+    "description": "ZUUmJ, NN",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 85.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 2,
+        "tail_salvaged": {
+          "letter": "A",
+          "conf": 77.0
+        }
+      },
+      "desc": {
+        "conf": 47.5
+      }
+    }
+  },
+  {
+    "center": [
+      1255.29,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "~U.OMF¢ ZT",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 64.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 29.5
+      }
+    }
+  },
+  {
+    "center": [
+      1376.79,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "YU.bDMPFO ZTHh\\",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 20.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 15.0
+      }
+    }
+  },
+  {
+    "center": [
+      1498.23,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "vU.bMPFQ pmN",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 14.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 48.0
+      }
+    }
+  },
+  {
+    "center": [
+      1619.73,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "VU.OMFG ZThY",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 19.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 27.0
+      }
+    }
+  },
+  {
+    "center": [
+      1801.89,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421F",
+    "description": "/+pj",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 18.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 55.0
+      }
+    }
+  },
+  {
+    "center": [
+      1923.39,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421F",
+    "description": "/+pj",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 58.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 54.0
+      }
+    }
+  },
+  {
+    "center": [
+      2085.33,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "vU.bMI 17p",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 47.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 29.0
+      }
+    }
+  },
+  {
+    "center": [
+      2206.83,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10424",
+    "description": "~U. OMI ZT",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 32.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 52.0
+      }
+    }
+  },
+  {
+    "center": [
+      1174.29,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10002",
+    "description": "/ 1pj \\",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 45.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 39.333333333333336
+      }
+    }
+  },
+  {
+    "center": [
+      1052.85,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10424",
+    "description": "pj",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 34.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 0.0
+      }
+    }
+  },
+  {
+    "center": [
+      1356.51,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "/ pj",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 72.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 47.5
+      }
+    }
+  },
+  {
+    "center": [
+      1478.01,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "/ 10pj",
+    "conf": {
+      "pattern": "P3",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 45.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 66.0
+      }
+    }
+  },
+  {
+    "center": [
+      271.41,
+      748.51
+    ],
+    "radius": 12.15,
+    "tag": "1LIAK10411",
+    "description": "0.ZP AT",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 14.0
+      },
+      "bot": {
+        "conf": 58.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 40.5
+      }
+    }
+  }
+]
