@@ -1,0 +1,374 @@
+[
+  {
+    "width": 2384.0,
+    "height": 1684.0
+  },
+  {
+    "center": [
+      951.63,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10431",
+    "description": "J らカドッえー 0~0.6MPa ごご",
+    "conf": {
+      "top": {
+        "conf": 47.0
+      },
+      "bot": {
+        "conf": 28.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 66.625
+      }
+    }
+  },
+  {
+    "center": [
+      1073.07,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10437",
+    "description": "OJ に ThEvE J 0~0.6MPa ご",
+    "conf": {
+      "top": {
+        "conf": 21.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 61.5
+      }
+    }
+  },
+  {
+    "center": [
+      1000.23,
+      388.27
+    ],
+    "radius": 12.15,
+    "tag": "1FIK10042",
+    "description": "797 0(H%%) 表示部 : アクリル Nor :133m3/h 40~200m37/h",
+    "conf": {
+      "top": {
+        "conf": 50.0
+      },
+      "bot": {
+        "conf": 56.0,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 66.9
+      }
+    }
+  },
+  {
+    "center": [
+      1255.29,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "の 3 ブルドッソ式 0~0.6MPa a",
+    "conf": {
+      "top": {
+        "conf": 56.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 56.125
+      }
+    }
+  },
+  {
+    "center": [
+      1376.79,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10427",
+    "description": "2) 3 ブルドッソ式 3 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 72.0
+      },
+      "bot": {
+        "conf": 5.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 59.375
+      }
+    }
+  },
+  {
+    "center": [
+      1498.23,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10427",
+    "description": "の 3 ブルドッソ式 3 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 75.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 67.875
+      }
+    }
+  },
+  {
+    "center": [
+      1619.73,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "つ 3 プルドッソ式 3 0v0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 14.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 63.875
+      }
+    }
+  },
+  {
+    "center": [
+      1801.89,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10427",
+    "description": "つつてつうブルドンソ式 : 0~0.6MPan.",
+    "conf": {
+      "top": {
+        "conf": 65.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 57.888888888888886
+      }
+    }
+  },
+  {
+    "center": [
+      1923.39,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "” © ブルドッ式 0~0.6MPga.",
+    "conf": {
+      "top": {
+        "conf": 55.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 59.5
+      }
+    }
+  },
+  {
+    "center": [
+      2085.33,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "/ つ < うぅブルドッ式 = 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 59.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 64.77777777777777
+      }
+    }
+  },
+  {
+    "center": [
+      2206.83,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "2) < うブルドッソ式 2 0~0.6MPa.",
+    "conf": {
+      "top": {
+        "conf": 76.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 60.111111111111114
+      }
+    }
+  },
+  {
+    "center": [
+      1174.29,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "つ 3 ブルドッソ式 2 0~0.6MPa a",
+    "conf": {
+      "top": {
+        "conf": 71.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 65.22222222222223
+      }
+    }
+  },
+  {
+    "center": [
+      1052.85,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "つ 3 ブルドソ式 2 0~0.6MPa a",
+    "conf": {
+      "top": {
+        "conf": 61.0
+      },
+      "bot": {
+        "conf": 28.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 74.44444444444444
+      }
+    }
+  },
+  {
+    "center": [
+      1356.51,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "つ 3 ブルドッソ式 : 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 31.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 67.75
+      }
+    }
+  },
+  {
+    "center": [
+      1478.01,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "つつブルドッソ式 : 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 49.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 61.142857142857146
+      }
+    }
+  },
+  {
+    "center": [
+      271.41,
+      748.51
+    ],
+    "radius": 12.15,
+    "tag": "1LIAK10041",
+    "description": "% = EEX 8 0~6.2m =<",
+    "conf": {
+      "top": {
+        "conf": 77.0
+      },
+      "bot": {
+        "conf": 5.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 56.5
+      }
+    }
+  }
+]

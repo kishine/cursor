@@ -1,0 +1,422 @@
+[
+  {
+    "width": 2384.0,
+    "height": 1684.0
+  },
+  {
+    "center": [
+      951.63,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10431",
+    "description": "て っ に nEvE J 0~0.6MPqg ご",
+    "conf": {
+      "top": {
+        "conf": 63.0,
+        "method": "ADAPTIVE",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 94.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 47.0,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1073.07,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10431",
+    "description": "& = プル ドッ 式 J 0~0.6MPa ご",
+    "conf": {
+      "top": {
+        "conf": 52.0,
+        "method": "ADAPTIVE",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 39.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 56.375,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1000.23,
+      388.27
+    ],
+    "radius": 12.15,
+    "tag": "1FIK10042",
+    "description": "ォ リ フロ (分 在 型 ) 表示 部 : アク リル Nor :133m3/h 40~200m3/h",
+    "conf": {
+      "top": {
+        "conf": 64.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 55.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 64.86666666666666,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1255.29,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "の つ て つう ルッ 2 0~0.6MPoa",
+    "conf": {
+      "top": {
+        "conf": 30.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 81.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 48.0,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1376.79,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "ba] < つう カッ 3 0~0.6MPa a",
+    "conf": {
+      "top": {
+        "conf": 71.0,
+        "method": "ADAPTIVE",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 84.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 48.57142857142857,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1498.23,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "の くう ルッ 2 0~0.6MPa a",
+    "conf": {
+      "top": {
+        "conf": 45.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 63.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 59.0,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1619.73,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10472",
+    "description": "の くう ルッ 3 0~0.6MPqac",
+    "conf": {
+      "top": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 7.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 42.0,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1801.89,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "bed © ブル ド ソ 式 3 0~0.6MPaa.",
+    "conf": {
+      "top": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 71.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 66.875,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1923.39,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "ーー ~y て つう ブル ドッ ソ 式 3 0~0 6MPa",
+    "conf": {
+      "top": {
+        "conf": 34.0,
+        "method": "ADAPTIVE",
+        "psm": 13
+      },
+      "bot": {
+        "conf": 81.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 60.36363636363637,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      2085.33,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "J に < つう ブル ドッ 式 2 0~0.6MPaa.",
+    "conf": {
+      "top": {
+        "conf": 59.0,
+        "method": "OTSU",
+        "psm": 13
+      },
+      "bot": {
+        "conf": 4.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 51.77777777777778,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      2206.83,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "el くつ no. 0~0.6MPoa",
+    "conf": {
+      "top": {
+        "conf": 39.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 82.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 40.5,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1174.29,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "の 3 ブル ド ソ 式 in 0~0 6MPa a",
+    "conf": {
+      "top": {
+        "conf": 12.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 78.3,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1052.85,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "a bo ブル ド ソ 式 in 0~0 6MPag a",
+    "conf": {
+      "top": {
+        "conf": 27.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 63.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 64.3,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1356.51,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "4 て の 3 ブル ドッ ノ 式 3 0~0 5MPaoa_",
+    "conf": {
+      "top": {
+        "conf": 40.0,
+        "method": "ADAPTIVE",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 63.0,
+        "method": "ADAPTIVE",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 60.18181818181818,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      1478.01,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10472",
+    "description": "トー De] くう ブル ドッ 式 3 0~0 MPa a.",
+    "conf": {
+      "top": {
+        "conf": 42.0,
+        "method": "OTSU",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 56.2,
+        "method": "OTSU",
+        "psm": 6
+      }
+    }
+  },
+  {
+    "center": [
+      271.41,
+      748.51
+    ],
+    "radius": 12.15,
+    "tag": "1LIAK10041",
+    "description": "き EER OS 0~6 om =",
+    "conf": {
+      "top": {
+        "conf": 89.0,
+        "method": "ADAPTIVE",
+        "psm": 7
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8
+      },
+      "desc": {
+        "conf": 57.5,
+        "method": "ADAPTIVE",
+        "psm": 6
+      }
+    }
+  }
+]

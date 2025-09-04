@@ -8,7 +8,27 @@
             "name": "Python Debugger: Python File",
             "type": "debugpy",
             "request": "launch",
-            "program": "${file}"
+            "program": "${file}",
+            "args": [
+                "--tesseract-cmd", "C:\\Users\\A92018\\AppData\\Local\\programs\\Tesseract-OCR\\tesseract.exe",
+                "--tessdata-dir",  "C:\\Users\\A92018\\AppData\\Local\\programs\\Tesseract-OCR\\tessdata",
+                "--zip", "roi_crops_centered_v2.zip",
+                "--meta", "roi_crops_centered_v2_meta.json",
+                "--out", "output_with_text_ocr_v72.json",
+                "--ring-width-ratio", "0.00",
+                "--upsample", "2.8",
+                "--psm-tag-primary", "7", "--psm-tag-fallback", "13",
+                "--psm-bot-primary", "8", "--psm-bot-fallback", "13",
+                "--top-band", "0.70,0.10",
+                "--bot-band", "0.75,0.10",
+                "--desc-edge", "1.05",
+                "--xscale-bot", "1.15",
+                "--dilate-top", "1", "--dilate-bot", "0"
+                "--debug",
+                "--debug-dir", "debug_v6",
+                "--emit-conf",
+                "--user-words", "user_words_jp.txt"
+            ],
             "pythonPath": "C:\\Users\\A92018\\AppData\\Local\\anaconda3\\envs\\py310\\python.exe"
         }
     ]
