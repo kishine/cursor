@@ -5,14 +5,350 @@
   },
   {
     "center": [
-      951.63,
-      558.31
+      1672.35,
+      1071.73
     ],
-    "radius": 12.15,
-    "tag": "1PIK14314",
-    "description": "vU,.OMPQ pj へ",
+    "radius": 17.01,
+    "tag": "1LIAK10008",
+    "description": "1PI 043)",
     "conf": {
       "pattern": "P2",
+      "top": {
+        "conf": 7.0
+      },
+      "bot": {
+        "conf": 2.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 62.0
+      }
+    }
+  },
+  {
+    "center": [
+      1417.23,
+      890.35
+    ],
+    "radius": 17.01,
+    "tag": "1FIK10000",
+    "description": "Pry 1 0438 &",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 26.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 55.0
+      }
+    }
+  },
+  {
+    "center": [
+      1575.99,
+      578.53
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10000",
+    "description": "CIF 10430",
+    "conf": {
+      "pattern": "P1",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 14.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 66.5
+      }
+    }
+  },
+  {
+    "center": [
+      1819.71,
+      1071.73
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10000",
+    "description": "1PIN 2 042 堆 4 oY’",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 32.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 59.833333333333336
+      }
+    }
+  },
+  {
+    "center": [
+      260.85,
+      249.79
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10000",
+    "description": "1PIN 2 04218 4 {YY",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 23.5,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 64.2
+      }
+    }
+  },
+  {
+    "center": [
+      255.15,
+      646.6
+    ],
+    "radius": 16.98,
+    "tag": "1PIK10000",
+    "description": "PE 2 042)C A CY",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 13.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 61.2
+      }
+    }
+  },
+  {
+    "center": [
+      255.15,
+      561.55
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10000",
+    "description": "PI 2 04210 4 Fa wt",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 10.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 53.0
+      }
+    }
+  },
+  {
+    "center": [
+      595.29,
+      561.55
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10081",
+    "description": "PI 042",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 38.0,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 76.5
+      }
+    }
+  },
+  {
+    "center": [
+      810.75,
+      1117.09
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10081",
+    "description": "PI 042",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 38.0,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 72.0
+      }
+    }
+  },
+  {
+    "center": [
+      912.75,
+      1117.09
+    ],
+    "radius": 17.01,
+    "tag": "1PIK10000E",
+    "description": "1PI 042",
+    "conf": {
+      "pattern": "P2",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 7.0,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 65.0
+      }
+    }
+  },
+  {
+    "center": [
+      2256.51,
+      885.55
+    ],
+    "radius": 8.85,
+    "tag": "1LIAK10000",
+    "description": "ーーしる ] 3 ブルドッソ式 3",
+    "conf": {
+      "pattern": "P1",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 36.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 75.4
+      }
+    }
+  },
+  {
+    "center": [
+      513.45,
+      1340.77
+    ],
+    "radius": 9.03,
+    "tag": "1FIK10005",
+    "description": "Sd MM S ブルドッソ式 5",
+    "conf": {
+      "pattern": "P1",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 36.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 67.125
+      }
+    }
+  },
+  {
+    "center": [
+      529.05,
+      1114.63
+    ],
+    "radius": 9.03,
+    "tag": "1PIK10000",
+    "description": "ーー [ap] 3 ブルドソ式 5",
+    "conf": {
+      "pattern": "P1",
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 56.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 67.25
+      }
+    }
+  },
+  {
+    "center": [
+      529.05,
+      1147.27
+    ],
+    "radius": 9.69,
+    "tag": "1LIAK10001",
+    "description": "ーーにう 4 ブルドソ式 g",
+    "conf": {
+      "pattern": "P1",
+      "top": {
+        "conf": 30.0
+      },
+      "bot": {
+        "conf": 0.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 68.77777777777777
+      }
+    }
+  },
+  {
+    "center": [
+      529.05,
+      1009.27
+    ],
+    "radius": 9.03,
+    "tag": "1LIAK10000N",
+    "description": "ーー Mm 3 ブルドンソン式 3",
+    "conf": {
+      "pattern": "P1",
       "top": {
         "conf": 0.0
       },
@@ -23,380 +359,3389 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 31.0
+        "conf": 64.75
       }
     }
   },
   {
     "center": [
-      1073.07,
-      558.31
+      529.05,
+      1041.31
     ],
-    "radius": 12.15,
-    "tag": "1PIK14318B",
-    "description": "vU.DMPFQ 7pN",
+    "radius": 9.03,
+    "tag": "1PIK10000Y",
+    "description": "< <i = Et ©",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 57.0,
-        "method": "ADAPTIVE",
-        "psm": 8,
-        "dilate": 2,
-        "tail_salvaged": {
-          "letter": "B",
-          "conf": 90.0
-        }
-      },
-      "desc": {
-        "conf": 32.5
-      }
-    }
-  },
-  {
-    "center": [
-      1000.23,
-      388.27
-    ],
-    "radius": 12.15,
-    "tag": "1FIK10434A",
-    "description": "ZZU り Um J, 4 ロロ NN",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 89.0,
+        "conf": 55.0,
         "method": "ADAPTIVE",
         "psm": 7,
-        "dilate": 0,
-        "tail_salvaged": {
-          "letter": "A",
-          "conf": 92.0
-        }
-      },
-      "desc": {
-        "conf": 40.0
-      }
-    }
-  },
-  {
-    "center": [
-      1255.29,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK10421A",
-    "description": "vU.bMF 0 ZTh\\",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 57.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 42.666666666666664
-      }
-    }
-  },
-  {
-    "center": [
-      1376.79,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK14218",
-    "description": "vU.bMP 0 pi へ",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 52.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 17.5
-      }
-    }
-  },
-  {
-    "center": [
-      1498.23,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK14210",
-    "description": "vU.DMPQ ZTHhY",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 49.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 48.5
-      }
-    }
-  },
-  {
-    "center": [
-      1619.73,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK14210D",
-    "description": "vU.bMPO ZTHhY",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 47.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 0,
-        "tail_salvaged": {
-          "letter": "D",
-          "conf": 86.0
-        }
-      },
-      "desc": {
-        "conf": 30.0
-      }
-    }
-  },
-  {
-    "center": [
-      1801.89,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK10421E",
-    "description": "/4pj",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 58.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 50.0
-      }
-    }
-  },
-  {
-    "center": [
-      1923.39,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK10421F",
-    "description": "101)",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 24.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 48.0
-      }
-    }
-  },
-  {
-    "center": [
-      2085.33,
-      570.43
-    ],
-    "radius": 12.15,
-    "tag": "1PIK14210",
-    "description": "vU.DMf pi",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 46.0,
-        "method": "OTSU",
-        "psm": 8,
         "dilate": 0
       },
       "desc": {
-        "conf": 36.0
+        "conf": 61.6
       }
     }
   },
   {
     "center": [
-      2206.83,
-      570.43
+      929.79,
+      1435.45
     ],
-    "radius": 12.15,
-    "tag": "1PIK10421F",
-    "description": "vU.DMf pi",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 60.0,
-        "method": "OTSU",
-        "psm": 7,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 8.5
-      }
-    }
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
   },
   {
     "center": [
-      1174.29,
-      1279.03
+      717.39,
+      1429.03
     ],
-    "radius": 12.15,
-    "tag": "1PIK10042V",
-    "description": "100",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 17.0,
-        "method": "OTSU",
-        "psm": 7,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 51.0
-      }
-    }
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
   },
   {
     "center": [
-      1052.85,
-      1279.03
+      598.17,
+      1286.47
     ],
-    "radius": 12.15,
-    "tag": "1PIK10420",
-    "description": "7101",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 30.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 0
-      },
-      "desc": {
-        "conf": 59.0
-      }
-    }
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
   },
   {
     "center": [
-      1356.51,
-      1279.03
+      690.33,
+      1353.19
     ],
-    "radius": 12.15,
-    "tag": "1PIK10421K",
-    "description": "/ 1pj",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 53.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 71.5
-      }
-    }
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
   },
   {
     "center": [
-      1478.01,
-      1279.03
+      822.63,
+      1358.17
     ],
-    "radius": 12.15,
-    "tag": "1PIK10042U",
-    "description": "/ 1pj",
-    "conf": {
-      "pattern": "P3",
-      "top": {
-        "conf": 0.0
-      },
-      "bot": {
-        "conf": 51.0,
-        "method": "ADAPTIVE",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 72.0
-      }
-    }
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
   },
   {
     "center": [
-      271.41,
-      748.51
+      806.01,
+      514.27
     ],
-    "radius": 12.15,
-    "tag": "1LIAK10411",
-    "description": "I~, ZT ZI",
-    "conf": {
-      "pattern": "P2",
-      "top": {
-        "conf": 45.0
-      },
-      "bot": {
-        "conf": 79.0,
-        "method": "ADAPTIVE",
-        "psm": 8,
-        "dilate": 2
-      },
-      "desc": {
-        "conf": 22.333333333333332
-      }
-    }
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      709.23,
+      790.45
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      683.91,
+      719.65
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      647.97,
+      719.35
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      731.37,
+      554.89
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      752.37,
+      715.09
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      793.53,
+      1065.55
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      790.89,
+      1098.85
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      786.87,
+      785.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      822.51,
+      952.09
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      819.87,
+      986.95
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      905.19,
+      961.51
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1189.77,
+      980.53
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1027.83,
+      929.89
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.99,
+      982.03
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1183.77,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1152.51,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      991.71,
+      969.91
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.69,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1231.29,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1231.29,
+      1236.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.69,
+      1236.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1067.43,
+      796.63
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      901.29,
+      721.75
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1210.29,
+      923.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1143.45,
+      939.79
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1143.45,
+      903.79
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1291.65,
+      923.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      630.81,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      594.87,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      800.07,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1669.29,
+      1335.37
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1636.47,
+      1333.15
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1898.97,
+      946.15
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1658.67,
+      1164.37
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.23,
+      727.81
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.23,
+      760.45
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1569.15,
+      1234.93
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1636.47,
+      1413.31
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1669.29,
+      1413.31
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1422.69,
+      675.19
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1357.47,
+      761.17
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      902.29
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1540.47,
+      836.05
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1820.91,
+      917.95
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1770.33,
+      903.73
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1848.57,
+      967.45
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1848.57,
+      944.05
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1817.19,
+      675.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1770.33,
+      876.37
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1798.89,
+      648.85
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1949.25,
+      735.97
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2024.19,
+      794.17
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1368.75,
+      866.23
+    ],
+    "radius": 9.15,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1368.75,
+      833.11
+    ],
+    "radius": 9.15,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1494.81,
+      849.49
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      849.49
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1440.99,
+      645.07
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1357.47,
+      728.53
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      931.33
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1820.91,
+      885.31
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      923.31,
+      1469.23
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      959.31,
+      995.35
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      943.29,
+      790.45
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      551.37,
+      100.87
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2256.51,
+      885.55
+    ],
+    "radius": 8.85,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      513.45,
+      1340.77
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      529.05,
+      1114.63
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      529.05,
+      1147.27
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      529.05,
+      1009.27
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      529.05,
+      1041.31
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      929.79,
+      1435.45
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      717.39,
+      1429.03
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      598.17,
+      1286.47
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      690.33,
+      1353.19
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      822.63,
+      1358.17
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      806.01,
+      514.27
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      709.23,
+      790.45
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      683.91,
+      719.65
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      647.97,
+      719.35
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      731.37,
+      554.89
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      752.37,
+      715.09
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      793.53,
+      1065.55
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      790.89,
+      1098.85
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      786.87,
+      785.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      822.51,
+      952.09
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      819.87,
+      986.95
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      905.19,
+      961.51
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1189.77,
+      980.53
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1027.83,
+      929.89
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.99,
+      982.03
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1183.77,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1152.51,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      991.71,
+      969.91
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.69,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1231.29,
+      1177.51
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1231.29,
+      1236.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1287.69,
+      1236.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1067.43,
+      796.63
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      901.29,
+      721.75
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1210.29,
+      923.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1143.45,
+      939.79
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1143.45,
+      903.79
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1291.65,
+      923.11
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      630.81,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      594.87,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      800.07,
+      184.57
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1669.29,
+      1335.37
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1636.47,
+      1333.15
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1898.97,
+      946.15
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1658.67,
+      1164.37
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.23,
+      727.81
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.23,
+      760.45
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1569.15,
+      1234.93
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1636.47,
+      1413.31
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1669.29,
+      1413.31
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1422.69,
+      675.19
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1357.47,
+      761.17
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      902.29
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1540.47,
+      836.05
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1820.91,
+      917.95
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1770.33,
+      903.73
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1848.57,
+      967.45
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1848.57,
+      944.05
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1817.19,
+      675.43
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1770.33,
+      876.37
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1798.89,
+      648.85
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1949.25,
+      735.97
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2024.19,
+      794.17
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1368.75,
+      866.23
+    ],
+    "radius": 9.15,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1368.75,
+      833.11
+    ],
+    "radius": 9.15,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1494.81,
+      849.49
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      849.49
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1440.99,
+      645.07
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1357.47,
+      728.53
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.55,
+      931.33
+    ],
+    "radius": 9.03,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1820.91,
+      885.31
+    ],
+    "radius": 9.27,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      923.31,
+      1469.23
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      959.31,
+      995.35
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      943.29,
+      790.45
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      551.37,
+      100.87
+    ],
+    "radius": 9.69,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      249.1
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      270.34
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      291.58
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      312.85
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      227.83
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      249.1
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      270.34
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      291.58
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      312.85
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      334.12
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      355.36
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      376.63
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      426.22
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      447.49
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      468.76
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      490.0
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      603.37
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      624.64
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      645.88
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1162.14,
+      667.15
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      404.98
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      426.22
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      447.49
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      468.76
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      490.0
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      511.24
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      532.51
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      553.78
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      582.1
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      603.37
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      624.64
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      645.88
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      667.15
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      688.42
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      709.66
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1406.58,
+      730.93
+    ],
+    "radius": 10.62,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1776.87,
+      1184.89
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1104.57,
+      1124.23
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      808.41,
+      1147.27
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      909.39,
+      1098.01
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      422.13,
+      1453.63
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      448.71,
+      1427.05
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1166.13,
+      1453.63
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1192.65,
+      1427.05
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1683.51,
+      1253.29
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1997.61,
+      1230.25
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1116.09,
+      1076.95
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      765.39,
+      1289.89
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1558.95,
+      1312.87
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1835.31,
+      1312.03
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1733.07,
+      1166.29
+    ],
+    "radius": 10.65,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      437.02
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      814.9
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1358.17
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1429.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.52,
+      687.07
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      460.63
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      616.21
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      791.29
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      933.01
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1098.34
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1277.56
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1381.78
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      843.45,
+      848.89
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      991.05,
+      970.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1757.91,
+      590.35
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1613.37,
+      589.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      519.57,
+      633.73
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1707.87,
+      387.31
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1854.99,
+      796.09
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      714.87,
+      754.39
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1518.75,
+      405.13
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      624.39,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1572.63,
+      450.25
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.79,
+      494.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1058.49,
+      1328.59
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1282.23,
+      1117.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1303.95,
+      984.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1230.93,
+      1080.67
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      517.23,
+      1287.19
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1295.07,
+      616.21
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      649.05,
+      1134.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      818.49,
+      913.33
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      956.85,
+      708.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      941.97,
+      606.97
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1106.01,
+      363.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1484.25,
+      1019.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      977.25,
+      1335.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1353.57,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1062.33,
+      1182.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1166.73,
+      328.15
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      842.13,
+      554.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1081.47,
+      1044.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      827.49,
+      943.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1373.67,
+      1036.27
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      540.45,
+      830.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1421.37,
+      1075.69
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1097.49,
+      1202.77
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1712.91,
+      496.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      962.31,
+      1055.29
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.53,
+      1045.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      845.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      877.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      792.15,
+      1043.83
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      138.07
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      172.87
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      843.45,
+      848.89
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      991.05,
+      970.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1757.91,
+      590.35
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1613.37,
+      589.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      519.57,
+      633.73
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1707.87,
+      387.31
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1854.99,
+      796.09
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      714.87,
+      754.39
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1518.75,
+      405.13
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      624.39,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1572.63,
+      450.25
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.79,
+      494.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1058.49,
+      1328.59
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1282.23,
+      1117.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1303.95,
+      984.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1230.93,
+      1080.67
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      517.23,
+      1287.19
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1295.07,
+      616.21
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      649.05,
+      1134.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      818.49,
+      913.33
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      956.85,
+      708.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      941.97,
+      606.97
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1106.01,
+      363.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1484.25,
+      1019.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      977.25,
+      1335.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1353.57,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1062.33,
+      1182.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1166.73,
+      328.15
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      842.13,
+      554.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1081.47,
+      1044.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      827.49,
+      943.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1373.67,
+      1036.27
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      540.45,
+      830.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1421.37,
+      1075.69
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1097.49,
+      1202.77
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1712.91,
+      496.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      962.31,
+      1055.29
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.53,
+      1045.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      845.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      877.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      792.15,
+      1043.83
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      138.07
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      172.87
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      437.02
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      814.9
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1358.17
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1429.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.52,
+      687.07
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      460.63
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      616.21
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      791.29
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      933.01
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1098.34
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1277.56
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1381.78
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      843.45,
+      848.89
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      991.05,
+      970.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1757.91,
+      590.35
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1613.37,
+      589.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      519.57,
+      633.73
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1707.87,
+      387.31
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1854.99,
+      796.09
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      714.87,
+      754.39
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1518.75,
+      405.13
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      624.39,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1572.63,
+      450.25
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1466.79,
+      494.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1058.49,
+      1328.59
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1282.23,
+      1117.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1303.95,
+      984.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1230.93,
+      1080.67
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      517.23,
+      1287.19
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1295.07,
+      616.21
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      649.05,
+      1134.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      818.49,
+      913.33
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      956.85,
+      708.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      941.97,
+      606.97
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1106.01,
+      363.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1484.25,
+      1019.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      977.25,
+      1335.61
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1353.57,
+      1160.71
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1062.33,
+      1182.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1166.73,
+      328.15
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      842.13,
+      554.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1081.47,
+      1044.01
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      827.49,
+      943.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1373.67,
+      1036.27
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      540.45,
+      830.65
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1421.37,
+      1075.69
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1097.49,
+      1202.77
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1712.91,
+      496.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      962.31,
+      1055.29
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1690.53,
+      1045.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      845.23
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1674.03,
+      877.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      792.15,
+      1043.83
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      138.07
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1256.19,
+      172.87
+    ],
+    "radius": 13.77,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      437.02
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      814.9
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1358.17
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      219.75,
+      1429.03
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.52,
+      687.07
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      460.63
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      616.21
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      791.29
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      933.01
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1098.34
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1277.86
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      2189.58,
+      1381.78
+    ],
+    "radius": 14.16,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      382.77,
+      975.37
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      864.57,
+      828.91
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      793.71,
+      724.99
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1346.37,
+      257.35
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1672.35,
+      932.83
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1110.21,
+      843.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1218.87,
+      843.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1894.35,
+      1065.13
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      1077.15,
+      843.07
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      703.95,
+      937.57
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
+  },
+  {
+    "center": [
+      959.07,
+      828.91
+    ],
+    "radius": 14.19,
+    "tag": "",
+    "description": ""
   }
 ]
