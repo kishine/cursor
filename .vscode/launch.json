@@ -16,7 +16,7 @@
                 "--meta", "roi_crops_centered_v2_meta.json",
                 "--out", "output_with_text_ocr_v72.json",
                 "--ring-width-ratio", "0.00",
-                "--upsample", "2.8",
+                "--upsample", "2.6",
                 "--psm-tag-primary", "7", "--psm-tag-fallback", "13",
                 "--psm-bot-primary", "8", "--psm-bot-fallback", "13",
                 "--top-band", "0.70,0.10",
@@ -25,7 +25,7 @@
                 "--xscale-bot", "1.15",
                 "--dilate-top", "1", "--dilate-bot", "0"
                 "--debug",
-                "--debug-dir", "debug_v6",
+                "--debug-dir", "debug_v7",
                 "--emit-conf",
                 "--user-words", "user_words_jp.txt"
             ],

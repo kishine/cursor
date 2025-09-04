@@ -1,0 +1,382 @@
+[
+  {
+    "width": 2384.0,
+    "height": 1684.0
+  },
+  {
+    "center": [
+      951.63,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10043",
+    "description": "にのにブルドン式 4 0~0.6MPa =",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 16.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 58.111111111111114
+      }
+    }
+  },
+  {
+    "center": [
+      1073.07,
+      558.31
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10043E",
+    "description": "OJ にブルドッ式 4 0~0.6MPag =",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 72.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0,
+        "tail_salvaged": {
+          "letter": "E",
+          "conf": 67.0
+        }
+      },
+      "desc": {
+        "conf": 66.375
+      }
+    }
+  },
+  {
+    "center": [
+      1000.23,
+      388.27
+    ],
+    "radius": 12.15,
+    "tag": "1FIK10434A",
+    "description": "ォリフロ (分薄型 ) 表示部 : アクリル Nor:133m3/h 40~200m3/h",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 85.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 2,
+        "tail_salvaged": {
+          "letter": "A",
+          "conf": 77.0
+        }
+      },
+      "desc": {
+        "conf": 79.28571428571429
+      }
+    }
+  },
+  {
+    "center": [
+      1255.29,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "つ 3 ブルドッソ式 3 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 64.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 67.5
+      }
+    }
+  },
+  {
+    "center": [
+      1376.79,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421",
+    "description": "つ 3 ブルドソ式 : 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 20.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 72.75
+      }
+    }
+  },
+  {
+    "center": [
+      1498.23,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "2) 3 ブルドッソ式 3 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 14.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 61.25
+      }
+    }
+  },
+  {
+    "center": [
+      1619.73,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "つつ 3 ブルドソ式 3 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 19.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 70.75
+      }
+    }
+  },
+  {
+    "center": [
+      1801.89,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421F",
+    "description": "つうブルドッソ式 : 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 18.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 63.42857142857143
+      }
+    }
+  },
+  {
+    "center": [
+      1923.39,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10421F",
+    "description": "つ 3 ブルドッソ式 : 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 58.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 72.875
+      }
+    }
+  },
+  {
+    "center": [
+      2085.33,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "/ つ 3 ブルドンソン式 0~0.6MPa",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 47.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 72.5
+      }
+    }
+  },
+  {
+    "center": [
+      2206.83,
+      570.43
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10424",
+    "description": "つ < うブルドッソ式 3 0~0.6MPa.",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 32.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 72.0
+      }
+    }
+  },
+  {
+    "center": [
+      1174.29,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10002",
+    "description": "つ 3 ブルドッソ式 2 0~0.6MPa.",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 45.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 66.0
+      }
+    }
+  },
+  {
+    "center": [
+      1052.85,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10424",
+    "description": "つ 3 ブルドンソ式 3 0~0.6MPa a.",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 34.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 65.11111111111111
+      }
+    }
+  },
+  {
+    "center": [
+      1356.51,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042",
+    "description": "つつ 3 ブルドソ式 : 0~0.6MPa.",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 72.0,
+        "method": "OTSU",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 67.25
+      }
+    }
+  },
+  {
+    "center": [
+      1478.01,
+      1279.03
+    ],
+    "radius": 12.15,
+    "tag": "1PIK10042U",
+    "description": "つ 3 ブルドソ式 : 0~0.6MPa.",
+    "conf": {
+      "top": {
+        "conf": 0.0
+      },
+      "bot": {
+        "conf": 45.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 0
+      },
+      "desc": {
+        "conf": 75.625
+      }
+    }
+  },
+  {
+    "center": [
+      271.41,
+      748.51
+    ],
+    "radius": 12.15,
+    "tag": "1LIAK10411",
+    "description": "3 < トナ Ei 8 0~6.2m =X",
+    "conf": {
+      "top": {
+        "conf": 14.0
+      },
+      "bot": {
+        "conf": 58.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
+        "dilate": 2
+      },
+      "desc": {
+        "conf": 53.857142857142854
+      }
+    }
+  }
+]
