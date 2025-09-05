@@ -474,8 +474,8 @@ def build_argparser():
     p.add_argument("--scale", type=float, default=2.0)
     p.add_argument("--ring-width-ratio", type=float, default=0.00)  # 既定: 円は消さない
     # 可変BAND/横幅（赤枠：top/bot）
-    p.add_argument("--top-band", type=parse_band, default="0.70,0.10")
-    p.add_argument("--bot-band", type=parse_band, default="0.75,0.10")
+    p.add_argument("--top-band", type=parse_band, default="0.70,0.10") # size=2.0
+    p.add_argument("--bot-band", type=parse_band, default="0.75,0.10") # size=2.0
     p.add_argument("--desc-edge", type=float, default=1.05)   # Fallback 用
     p.add_argument("--xscale-top", type=float, default=0.90)
     p.add_argument("--xscale-bot", type=float, default=1.12)  # 末尾英字保護

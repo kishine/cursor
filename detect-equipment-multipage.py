@@ -10,7 +10,7 @@ assert os.path.exists(pdf_path)
 doc = fitz.open(pdf_path)
 out_dir = Path('roi_crops_centered_v2')
 out_dir.mkdir(exist_ok=True)
-zoom = 2.0
+zoom = 4.0
 meta = []
 
 for page_num, page in enumerate(doc, start=1):

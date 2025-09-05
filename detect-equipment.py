@@ -40,7 +40,7 @@ if radii.size:
 # Centered pads logic as user preferred
 out_dir = Path('roi_crops_centered_v2')
 out_dir.mkdir(exist_ok=True)
-zoom=2.0
+zoom=4.0
 meta=[]
 
 for i,(cx,cy,r) in enumerate(selected, start=1):

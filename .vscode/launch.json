@@ -12,6 +12,8 @@
             "args": [
                 "--tesseract-cmd", "C:\\Users\\A92018\\AppData\\Local\\programs\\Tesseract-OCR\\tesseract.exe",
                 "--tessdata-dir",  "C:\\Users\\A92018\\AppData\\Local\\programs\\Tesseract-OCR\\tessdata",
+                "--top-band", "type=parse_band", "default=0.70,0.10",
+                "--bot-band", "type=parse_band", "default=0.75,0.10",
                 "--xscale-bot", "1.25",
                 "--xscale-desc", "1.50",
                 "--upsample", "2.8",
