@@ -54,15 +54,18 @@ def clamp(xa, ya, xb, yb, W, H):
 
 # ---------- image preprocess ----------
 def preprocess(gray: np.ndarray, method: str, dilate_k: int) -> np.ndarray:
-    g = cv2.bilateralFilter(gray, 7, 35, 35)
+    g = cv2.bilateralFilter(gray, 7, 35, 35)  # フィルタリングの強化
     if method == "ADAPTIVE":
         bw = cv2.adaptiveThreshold(g, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
                                    cv2.THRESH_BINARY, 31, 10)
     else:
         _, bw = cv2.threshold(g, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+
+    # ノイズ除去のためのモルフォロジー処理
     if dilate_k and dilate_k > 0:
         k = cv2.getStructuringElement(cv2.MORPH_RECT, (dilate_k, dilate_k))
         bw = cv2.morphologyEx(bw, cv2.MORPH_CLOSE, k)
+
     # 黒文字前提の自動反転
     if (bw == 0).sum() / bw.size < 0.2:
         bw = 255 - bw
@@ -203,7 +206,8 @@ def score_bottom_candidate(raw: str, conf: float) -> Tuple[float, str]:
     elif len(body) > 4:
         body = body[-4:]  # ← ここを変更（先頭→末尾優先）
 
-    normalized = 'K1' + body + tail
+    normalized = '_K1' + body + tail
+    #normalized = '_' + s
 
     # スコア計算（加点バランス調整）
     score = conf
@@ -277,8 +281,8 @@ def detect_desc_block(gray: np.ndarray, cx_img: float, cy_img: float, r_img: flo
     # 上側候補帯（円の上 0.2r ～ 1.6r、横は ±xscale_desc*r）
     xa = int(max(0, cx_img - xscale_desc * r_img))
     xb = int(min(W, cx_img + xscale_desc * r_img))
-    ya = int(max(0, cy_img - 1.60 * r_img))
-    yb = int(max(0, cy_img - 0.20 * r_img))
+    ya = int(max(0, cy_img - 2.60 * r_img)) # 2.60
+    yb = int(max(0, cy_img - 1.02 * r_img)) # 1.00
     if ya >= yb or xa >= xb:
         return None, 0.0
 
@@ -474,8 +478,8 @@ def build_argparser():
     p.add_argument("--scale", type=float, default=2.0)
     p.add_argument("--ring-width-ratio", type=float, default=0.00)  # 既定: 円は消さない
     # 可変BAND/横幅（赤枠：top/bot）
-    p.add_argument("--top-band", type=parse_band, default="0.70,0.10") # size=2.0
-    p.add_argument("--bot-band", type=parse_band, default="0.75,0.10") # size=2.0
+    p.add_argument("--top-band", type=parse_band, default="0.80,0.10")
+    p.add_argument("--bot-band", type=parse_band, default="0.75,0.10")
     p.add_argument("--desc-edge", type=float, default=1.05)   # Fallback 用
     p.add_argument("--xscale-top", type=float, default=0.90)
     p.add_argument("--xscale-bot", type=float, default=1.12)  # 末尾英字保護

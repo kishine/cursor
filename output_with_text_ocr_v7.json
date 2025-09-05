@@ -9,21 +9,21 @@
       558.31
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "OO くり — IN ー ~ 1",
+    "tag": "1PI_K10043A",
+    "description": "Jad) OMP Ce",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 31.0,
-        "method": "OTSU",
+        "conf": 24.0,
+        "method": "ADAPTIVE",
         "psm": 8,
         "dilate": 0
       },
       "desc": {
-        "conf": 42.0
+        "conf": 56.333333333333336
       }
     }
   },
@@ -33,21 +33,21 @@
       558.31
     ],
     "radius": 12.15,
-    "tag": "1PIK10000N",
-    "description": "OO OO — IN R . [1",
+    "tag": "1PI_K10318",
+    "description": "ad) OMP Ce",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 28.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
+        "conf": 31.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 0
       },
       "desc": {
-        "conf": 57.714285714285715
+        "conf": 49.333333333333336
       }
     }
   },
@@ -57,21 +57,21 @@
       388.27
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "へ /J へしアヘ ia",
+    "tag": "1PI_K10434",
+    "description": "り 「 ・1 ソ 、 O~ 200",
     "conf": {
       "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 51.0,
-        "method": "OTSU",
-        "psm": 6,
-        "dilate": 2
+        "conf": 71.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 0
       },
       "desc": {
-        "conf": 39.5
+        "conf": 61.42857142857143
       }
     }
   },
@@ -81,21 +81,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー NM OO RE ーー C り",
+    "tag": "1PI_K10421A",
+    "description": "ナルドンソ式 : Y~0 BMPan",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 60.0,
-        "method": "OTSU",
-        "psm": 7,
+        "conf": 40.0,
+        "method": "ADAPTIVE",
+        "psm": 8,
         "dilate": 2
       },
       "desc": {
-        "conf": 42.42857142857143
+        "conf": 63.714285714285715
       }
     }
   },
@@ -105,21 +105,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー NM OO I ーー C り",
+    "tag": "1PI_K14218",
+    "description": "ナルドンソ式に NYA) BMPan",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 36.0,
-        "method": "ADAPTIVE",
-        "psm": 7,
+        "conf": 35.0,
+        "method": "OTSU",
+        "psm": 8,
         "dilate": 0
       },
       "desc": {
-        "conf": 52.0
+        "conf": 72.85714285714286
       }
     }
   },
@@ -129,21 +129,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー NM OO I Rn cH",
+    "tag": "1PI_K10421C",
+    "description": "ナルドンソ式に NYA) BMPan",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 34.0,
-        "method": "OTSU",
+        "conf": 44.0,
+        "method": "ADAPTIVE",
         "psm": 7,
-        "dilate": 0
+        "dilate": 2
       },
       "desc": {
-        "conf": 44.333333333333336
+        "conf": 74.85714285714286
       }
     }
   },
@@ -153,21 +153,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー ND - I Rn C り",
+    "tag": "1PI_K14210",
+    "description": "ナルドンソ式に YA) MPa",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 31.0,
+        "conf": 21.0,
         "method": "OTSU",
         "psm": 8,
-        "dilate": 0
+        "dilate": 2
       },
       "desc": {
-        "conf": 38.57142857142857
+        "conf": 71.14285714285714
       }
     }
   },
@@ -177,21 +177,25 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー ND OO RE Rn cH",
+    "tag": "1PI_K10042J",
+    "description": "ナルドンソ式に YA) BMPan",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
         "conf": 47.0,
-        "method": "OTSU",
+        "method": "ADAPTIVE",
         "psm": 8,
-        "dilate": 0
+        "dilate": 2,
+        "tail_salvaged": {
+          "letter": "J",
+          "conf": 71.0
+        }
       },
       "desc": {
-        "conf": 37.333333333333336
+        "conf": 73.57142857142857
       }
     }
   },
@@ -201,21 +205,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "J NM O I C り",
+    "tag": "1PI_K10042",
+    "description": "ナルドンソ式に YA) RMPnn",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 45.0,
+        "conf": 37.0,
         "method": "OTSU",
         "psm": 8,
         "dilate": 2
       },
       "desc": {
-        "conf": 48.0
+        "conf": 74.85714285714286
       }
     }
   },
@@ -225,21 +229,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ノの | OO I R C り",
+    "tag": "1PI_K14216",
+    "description": "ナルドンソ式 3 Y~0 BMPan",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 29.0,
+        "conf": 30.0,
         "method": "ADAPTIVE",
         "psm": 8,
         "dilate": 2
       },
       "desc": {
-        "conf": 49.875
+        "conf": 77.71428571428571
       }
     }
   },
@@ -249,21 +253,21 @@
       570.43
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー NM OO I nN @)",
+    "tag": "1PI_K10042H",
+    "description": "ナルドンソ式に NA) RMDnn",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P2",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 27.0,
+        "conf": 50.0,
         "method": "OTSU",
         "psm": 8,
-        "dilate": 2
+        "dilate": 0
       },
       "desc": {
-        "conf": 38.0
+        "conf": 69.85714285714286
       }
     }
   },
@@ -273,21 +277,25 @@
       1279.03
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "J NM OO a EG)",
+    "tag": "1PI_K10002J",
+    "description": "ブルドンソ式に I~) 6MPDnn",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 27.0,
-        "method": "ADAPTIVE",
-        "psm": 8,
-        "dilate": 2
+        "conf": 31.0,
+        "method": "OTSU",
+        "psm": 7,
+        "dilate": 2,
+        "tail_salvaged": {
+          "letter": "J",
+          "conf": 92.0
+        }
       },
       "desc": {
-        "conf": 47.4
+        "conf": 72.28571428571429
       }
     }
   },
@@ -297,21 +305,21 @@
       1279.03
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー MD くつ a GD)",
+    "tag": "1PI_K10420",
+    "description": "ブルドンソ式に I~) BMPan",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 24.0,
+        "conf": 0.0,
         "method": "OTSU",
         "psm": 8,
-        "dilate": 2
+        "dilate": 0
       },
       "desc": {
-        "conf": 43.4
+        "conf": 77.57142857142857
       }
     }
   },
@@ -321,21 +329,21 @@
       1279.03
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "J NM) OO a (nH",
+    "tag": "1PI_K10421K",
+    "description": "ブルドンソ式に NA) BMPan",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 26.0,
+        "conf": 33.0,
         "method": "ADAPTIVE",
         "psm": 8,
         "dilate": 0
       },
       "desc": {
-        "conf": 50.2
+        "conf": 70.28571428571429
       }
     }
   },
@@ -345,21 +353,21 @@
       1279.03
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "ヘー NM OO a GD)",
+    "tag": "1PI_K10021",
+    "description": "ブルドンソ式に Na) 6 の MPDnn",
     "conf": {
       "pattern": "P1",
       "top": {
         "conf": 0.0
       },
       "bot": {
-        "conf": 31.0,
+        "conf": 52.0,
         "method": "OTSU",
-        "psm": 8,
+        "psm": 7,
         "dilate": 0
       },
       "desc": {
-        "conf": 42.0
+        "conf": 72.33333333333333
       }
     }
   },
@@ -369,21 +377,21 @@
       748.51
     ],
     "radius": 12.15,
-    "tag": "1PIK10000",
-    "description": "<C <+ ここ",
+    "tag": "1LIA_K10414",
+    "description": "リンド",
     "conf": {
-      "pattern": "P1",
+      "pattern": "P3",
       "top": {
-        "conf": 0.0
+        "conf": 51.0
       },
       "bot": {
-        "conf": 47.0,
-        "method": "OTSU",
-        "psm": 8,
-        "dilate": 2
+        "conf": 35.0,
+        "method": "ADAPTIVE",
+        "psm": 7,
+        "dilate": 0
       },
       "desc": {
-        "conf": 51.333333333333336
+        "conf": 45.0
       }
     }
   }
