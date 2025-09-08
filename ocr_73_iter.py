@@ -341,6 +341,7 @@ def diagnose_pattern(hline_score: float, desc_h_in_r: float,
       - P3: 水平線あり(>=thresh) かつ 説明高 >= small_h
       - P1: それ以外（水平線弱い or 説明が小さい）
     """
+    print(desc_h_in_r)
     if hline_score >= thresh_hline:
         if desc_h_in_r >= large_h:
             return "P2"
@@ -486,8 +487,8 @@ def build_argparser():
     # 説明（青枠）の検出用
     p.add_argument("--xscale-desc", type=float, default=1.50) # 円中心 ± xscale_desc*r を候補横幅に
     p.add_argument("--hline-thresh", type=float, default=0.30)
-    p.add_argument("--desc-small-h", type=float, default=0.40)  # r 比：小さめ（~2行）
-    p.add_argument("--desc-large-h", type=float, default=0.90)  # r 比：大きめ（3行以上目安）
+    p.add_argument("--desc-small-h", type=float, default=0.80)  # r 比：小さめ（~2行）0.40
+    p.add_argument("--desc-large-h", type=float, default=1.20)  # r 比：大きめ（3行以上目安）0.90
 
     # 領域別 dilate
     p.add_argument("--dilate-top", type=int, default=1)

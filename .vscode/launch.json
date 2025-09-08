@@ -15,7 +15,7 @@
                 "--scale", "4.0",
                 "--xscale-top", "0.80",
                 "--xscale-bot", "1.60",
-                "--xscale-desc", "2.00",
+                "--xscale-desc", "3.00",
                 "--desc-edge", "0.95",
                 "--hline-thresh", "0.25",
                 "--upsample", "2.8",

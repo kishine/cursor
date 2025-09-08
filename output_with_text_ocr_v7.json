@@ -10,7 +10,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10043A",
-    "description": "Jad) OMP Ce",
+    "description": "2 7 イン EE にん 0 BMPa ©",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -23,7 +23,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 56.333333333333336
+        "conf": 50.666666666666664
       }
     }
   },
@@ -34,7 +34,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10318",
-    "description": "ad) OMP Ce",
+    "description": "An BMP",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -47,7 +47,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 49.333333333333336
+        "conf": 41.5
       }
     }
   },
@@ -60,7 +60,7 @@
     "tag": "1PI_K10434",
     "description": "り 「 ・1 ソ 、 O~ 200",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -82,9 +82,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10421A",
-    "description": "ナルドンソ式 : Y~0 BMPan",
+    "description": "ナルドンソ式 ) へ 0.6MPaa_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -95,7 +95,7 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 63.714285714285715
+        "conf": 75.57142857142857
       }
     }
   },
@@ -106,9 +106,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K14218",
-    "description": "ナルドンソ式に NYA) BMPan",
+    "description": "ナルドンソ式 0~0.0MPa",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -119,7 +119,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 72.85714285714286
+        "conf": 62.8
       }
     }
   },
@@ -130,9 +130,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10421C",
-    "description": "ナルドンソ式に NYA) BMPan",
+    "description": "ナルドンソ式 」 りへ 0.6MPaa_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -143,7 +143,7 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 74.85714285714286
+        "conf": 62.0
       }
     }
   },
@@ -154,9 +154,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K14210",
-    "description": "ナルドンソ式に YA) MPa",
+    "description": "ブルドッソ式りへ 0.6MPaa_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -167,7 +167,7 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 71.14285714285714
+        "conf": 67.28571428571429
       }
     }
   },
@@ -178,9 +178,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10042J",
-    "description": "ナルドンソ式に YA) BMPan",
+    "description": "ナルドンソ式 ) へ 0.6MPaaoa_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -195,7 +195,7 @@
         }
       },
       "desc": {
-        "conf": 73.57142857142857
+        "conf": 65.57142857142857
       }
     }
   },
@@ -206,9 +206,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10042",
-    "description": "ナルドンソ式に YA) RMPnn",
+    "description": "ナルドンソ式 ) へ 0.6MPaca_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -219,7 +219,7 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 74.85714285714286
+        "conf": 75.14285714285714
       }
     }
   },
@@ -230,9 +230,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K14216",
-    "description": "ナルドンソ式 3 Y~0 BMPan",
+    "description": "ナルドンソ式 」 ) りへ 0.6MPaga_",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -243,7 +243,7 @@
         "dilate": 2
       },
       "desc": {
-        "conf": 77.71428571428571
+        "conf": 63.44444444444444
       }
     }
   },
@@ -254,9 +254,9 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10042H",
-    "description": "ナルドンソ式に NA) RMDnn",
+    "description": "ブルドンソ式 」 0~0.6MPa",
     "conf": {
-      "pattern": "P2",
+      "pattern": "P3",
       "top": {
         "conf": 0.0
       },
@@ -267,7 +267,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 69.85714285714286
+        "conf": 60.833333333333336
       }
     }
   },
@@ -278,7 +278,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10002J",
-    "description": "ブルドンソ式に I~) 6MPDnn",
+    "description": "ブルドンソン式 | I~0.6MPa a",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -295,7 +295,7 @@
         }
       },
       "desc": {
-        "conf": 72.28571428571429
+        "conf": 61.857142857142854
       }
     }
   },
@@ -306,7 +306,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10420",
-    "description": "ブルドンソ式に I~) BMPan",
+    "description": "ブルドンソ式 | ) へ 0.6MPaa_",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -319,7 +319,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 77.57142857142857
+        "conf": 67.375
       }
     }
   },
@@ -330,7 +330,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10421K",
-    "description": "ブルドンソ式に NA) BMPan",
+    "description": "ブルドンソ式 | りへ 0.6MPaa_",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -343,7 +343,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 70.28571428571429
+        "conf": 69.125
       }
     }
   },
@@ -354,7 +354,7 @@
     ],
     "radius": 12.15,
     "tag": "1PI_K10021",
-    "description": "ブルドンソ式に Na) 6 の MPDnn",
+    "description": "ブルドンソ式 9 へ 0.6MPaa_",
     "conf": {
       "pattern": "P1",
       "top": {
@@ -367,7 +367,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 72.33333333333333
+        "conf": 73.42857142857143
       }
     }
   },
@@ -378,7 +378,7 @@
     ],
     "radius": 12.15,
     "tag": "1LIA_K10414",
-    "description": "リンド",
+    "description": "征圧式 — NG 9m =<",
     "conf": {
       "pattern": "P3",
       "top": {
@@ -391,7 +391,7 @@
         "dilate": 0
       },
       "desc": {
-        "conf": 45.0
+        "conf": 62.42857142857143
       }
     }
   }
