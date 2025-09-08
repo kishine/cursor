@@ -1,0 +1,90 @@
+Results for cropped_images_v7\circle_01.png:
+  Text: '=de' at (x=218, y=61, w=26, h=50)
+  Text: 'Nl' at (x=218, y=120, w=26, h=29)
+  Text: '=(al=V' at (x=218, y=155, w=26, h=113)
+  Text: 'IAAT' at (x=0, y=188, w=9, h=56)
+
+Results for cropped_images_v7\circle_02.png:
+  Text: '=a' at (x=218, y=61, w=26, h=34)
+  Text: '(ll' at (x=218, y=117, w=26, h=32)
+  Text: '—Ual' at (x=218, y=155, w=26, h=113)
+  Text: '=v' at (x=205, y=237, w=39, h=30)
+  Text: 'TE' at (x=59, y=63, w=63, h=24)
+  Text: 'AA' at (x=0, y=188, w=10, h=56)
+
+Results for cropped_images_v7\circle_03.png:
+  Text: '0(H%%)' at (x=101, y=2, w=112, h=38)
+  Text: 'RTH:' at (x=32, y=39, w=81, h=25)
+  Text: 'Nor' at (x=20, y=71, w=47, h=26)
+  Text: '40~200m3/h' at (x=25, y=99, w=194, h=38)
+
+Results for cropped_images_v7\circle_04.png:
+  Text: 'Th' at (x=51, y=63, w=38, h=24)
+  Text: '0~0.6MPa' at (x=51, y=103, w=143, h=26)
+  Text: 'TRD—1U3P-TGC(' at (x=202, y=0, w=26, h=260)
+
+Results for cropped_images_v7\circle_05.png:
+  Text: 'Oo' at (x=180, y=111, w=13, h=18)
+  Text: 'Th' at (x=51, y=63, w=38, h=24)
+  Text: 'NTS' at (x=0, y=171, w=9, h=56)
+  Text: '21' at (x=0, y=216, w=19, h=15)
+
+Results for cropped_images_v7\circle_06.png:
+  Text: 'Oo' at (x=180, y=111, w=13, h=18)
+  Text: 'Th' at (x=51, y=63, w=37, h=24)
+  Text: 'NTS' at (x=0, y=171, w=9, h=56)
+  Text: '21' at (x=0, y=216, w=19, h=15)
+
+Results for cropped_images_v7\circle_07.png:
+  Text: 'o' at (x=180, y=111, w=13, h=18)
+  Text: 'Tu' at (x=51, y=63, w=37, h=24)
+  Text: '\InT' at (x=0, y=171, w=9, h=56)
+  Text: '1' at (x=0, y=222, w=19, h=9)
+
+Results for cropped_images_v7\circle_08.png:
+  Text: '—-deNL—-ayl' at (x=189, y=93, w=43, h=167)
+  Text: 'o' at (x=180, y=111, w=13, h=18)
+  Text: 'Tu' at (x=51, y=63, w=37, h=24)
+  Text: 'In' at (x=0, y=171, w=9, h=56)
+
+Results for cropped_images_v7\circle_09.png:
+  Text: '~diNi—=0ul' at (x=176, y=96, w=55, h=164)
+  Text: 'NT' at (x=0, y=171, w=9, h=56)
+
+Results for cropped_images_v7\circle_10.png:
+  Text: '—dENL—-adl' at (x=189, y=93, w=43, h=167)
+  Text: 'a' at (x=0, y=15, w=12, h=13)
+  Text: 'NT' at (x=0, y=171, w=10, h=56)
+  Text: '21' at (x=0, y=216, w=19, h=15)
+
+Results for cropped_images_v7\circle_11.png:
+  Text: '—deNL—-ayl' at (x=189, y=93, w=43, h=167)
+  Text: 'NT:' at (x=0, y=171, w=10, h=56)
+  Text: '21' at (x=0, y=216, w=19, h=15)
+
+Results for cropped_images_v7\circle_12.png:
+  Text: '~de' at (x=181, y=96, w=47, h=50)
+  Text: 'Nt' at (x=203, y=152, w=25, h=27)
+  Text: '—0al' at (x=202, y=192, w=26, h=68)
+  Text: '@' at (x=75, y=138, w=94, h=94)
+  Text: '«' at (x=75, y=263, w=10, h=5)
+  Text: 'NT' at (x=0, y=172, w=10, h=46)
+  Text: '2]' at (x=0, y=217, w=19, h=10)
+
+Results for cropped_images_v7\circle_13.png:
+  Text: 'Tw' at (x=59, y=63, w=36, h=24)
+  Text: '0~0.6MPa' at (x=51, y=103, w=143, h=26)
+  Text: 'TRD-1U3P-TGC3(' at (x=202, y=0, w=27, h=260)
+
+Results for cropped_images_v7\circle_14.png:
+  Text: 'Tw' at (x=59, y=63, w=36, h=24)
+  Text: '0~0.6MPa' at (x=51, y=103, w=142, h=26)
+  Text: 'TRD-1U3P-TGC(' at (x=202, y=0, w=26, h=260)
+
+Results for cropped_images_v7\circle_15.png:
+  Text: 'Tw' at (x=59, y=63, w=36, h=24)
+  Text: '0~0.6MPa' at (x=50, y=103, w=143, h=26)
+  Text: 'TRD-1U3P-TGC(' at (x=202, y=0, w=26, h=260)
+
+Results for cropped_images_v7\circle_16.png:
+

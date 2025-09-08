@@ -1,0 +1,133 @@
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_01.png ---
+Circle center:
+(np.int64(121), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_02.png ---
+Circle center:
+(np.int64(122), np.int64(185))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_03.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_04.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_05.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_06.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_07.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_08.png ---
+Circle center:
+(np.int64(121), np.int64(184))
+Text Above Circle:
+wor JAN
+
+~(0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_09.png ---
+Circle center:
+(np.int64(121), np.int64(184))
+Text Above Circle:
+wor JA
+
+~(0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_10.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_11.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+ルル トブ エル vV
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_12.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_13.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+v0.6MF
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_14.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_15.png ---
+Circle center:
+(np.int64(122), np.int64(184))
+Text Above Circle:
+
+Text Inside Circle:
+
+
+--- C:\Users\A92018\Downloads\AI研修用\Development\understand-flow\cropped_images_v7\circle_16.png ---
+Circle center:
+(np.int64(121), np.int64(185))
+Text Above Circle:
+
+Text Inside Circle:
+
