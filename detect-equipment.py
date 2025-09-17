@@ -3,12 +3,14 @@ from pathlib import Path
 import numpy as np, json, zipfile
 
 pdf_path = 'エンジフローサンプル(チェック済) .pdf'
+pdf_path = 'K1-K0101_REV9_v9.pdf'
 assert os.path.exists(pdf_path)
 page = fitz.open(pdf_path)[0]
 
 # Detect circles (same logic)
 drawings = page.get_drawings()
 selected=[]
+selected_qu=[]
 for d in drawings:
     col = d.get('color')
     if not col or sum(col)/3.0 > 0.6:
@@ -25,7 +27,11 @@ for d in drawings:
     if ratio<0.98: continue
     kinds={it[0] for it in (d.get('items') or [])}
     if 'c' not in kinds and 'qu' not in kinds: continue
-    selected.append((rect.x0 + w/2, rect.y0 + h/2, 0.5*min(w,h)))
+    #if 'r' in kinds: continue # or (ratio > 0.95 and ratio < 1.05 ): continue
+    if 'c' in kinds:
+        selected.append((rect.x0 + w/2, rect.y0 + h/2, 0.5*min(w,h)))
+    if 'qu' in kinds:
+        selected_qu.append((rect.x0 + w/2, rect.y0 + h/2, 0.5*min(w,h)))
 
 # Dominant radius ±10%
 radii=np.array([r for _,_,r in selected])

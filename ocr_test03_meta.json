@@ -1,0 +1,2413 @@
+{
+  "count": 344,
+  "items": [
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_01.png",
+      "equipment": {
+        "tag": "1PI_KJO0121A",
+        "description": "RE\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_02.png",
+      "equipment": {
+        "tag": "1TIA_K10124",
+        "description": "0~100C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_03.png",
+      "equipment": {
+        "tag": "1PI_K012113",
+        "description": "陶膜式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_04.png",
+      "equipment": {
+        "tag": "1PI_KWO01212",
+        "description": "RE\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_05.png",
+      "equipment": {
+        "tag": "1TP_KI101210",
+        "description": "PeaRT\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_06.png",
+      "equipment": {
+        "tag": "1PI_K0121",
+        "description": "陶膜式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_07.png",
+      "equipment": {
+        "tag": "1FQ_K10104",
+        "description": "超音波式\n~1000m3/"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_08.png",
+      "equipment": {
+        "tag": "1FQ_K101072",
+        "description": "BERR\n1000m."
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_09.png",
+      "equipment": {
+        "tag": "1LIA_K101113",
+        "description": "0~6.2m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_01_10.png",
+      "equipment": {
+        "tag": "1ZILIA_KI10111A",
+        "description": "0~6.2m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_01.png",
+      "equipment": {
+        "tag": "1H1QC_KJ02T1A",
+        "description": "A\n|132\n|O~"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_02.png",
+      "equipment": {
+        "tag": "1TAIA_K10211A",
+        "description": "L=2m\nSP:6.5~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_03.png",
+      "equipment": {
+        "tag": "1XIA_KN0221A",
+        "description": "SP:100mg/L\n00mg/["
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_04.png",
+      "equipment": {
+        "tag": "1LIA_KN0221TA",
+        "description": "ERA\n0~3.5m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_05.png",
+      "equipment": {
+        "tag": "1HIA_KN0221TA",
+        "description": "[=2m\nSP:6.5~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_06.png",
+      "equipment": {
+        "tag": "1OCI_K10234",
+        "description": "\\N0へ5000ppb"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_02_07.png",
+      "equipment": {
+        "tag": "1FI_K10234",
+        "description": "型式:Pー062\n40~400mL/min"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_01.png",
+      "equipment": {
+        "tag": "1CPE_KL0231A",
+        "description": "FRE\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_02.png",
+      "equipment": {
+        "tag": "1PI_K102318",
+        "description": "FRR\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_03.png",
+      "equipment": {
+        "tag": "1CPE_K10231C",
+        "description": "FRR\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_04.png",
+      "equipment": {
+        "tag": "1PI_K102310",
+        "description": "iBR7\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_05.png",
+      "equipment": {
+        "tag": "1PI_K023V",
+        "description": "隅膜式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_06.png",
+      "equipment": {
+        "tag": "1PI_K0231",
+        "description": "FRE\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_07.png",
+      "equipment": {
+        "tag": "1PE_KN02304",
+        "description": "隅膜式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_08.png",
+      "equipment": {
+        "tag": "1PE_KN0230",
+        "description": "FR\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_09.png",
+      "equipment": {
+        "tag": "1PI_K1023J1",
+        "description": "隅膜式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_10.png",
+      "equipment": {
+        "tag": "1PI_K10231J",
+        "description": "faf=\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_03_11.png",
+      "equipment": {
+        "tag": "1CIA_K110234",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_01.png",
+      "equipment": {
+        "tag": "1FI_KRIO3TTA",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_02.png",
+      "equipment": {
+        "tag": "1PI_KO312A",
+        "description": "RR\n~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_03.png",
+      "equipment": {
+        "tag": "1TP_KI03T1A",
+        "description": "[gta\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_04.png",
+      "equipment": {
+        "tag": "1FC_K10317",
+        "description": "_、召江\n0~1000m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_05.png",
+      "equipment": {
+        "tag": "1OC_K10314",
+        "description": "0~5000ppb"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_04_06.png",
+      "equipment": {
+        "tag": "1FI_KX10317",
+        "description": "ps:P-062\n40~400mL/min"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_01.png",
+      "equipment": {
+        "tag": "1PI_K10431A",
+        "description": "TwEy\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_02.png",
+      "equipment": {
+        "tag": "1PI_K04313",
+        "description": "ブルドン式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_03.png",
+      "equipment": {
+        "tag": "1FI_K1043",
+        "description": "Nor:133m3/h\n40~200m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_04.png",
+      "equipment": {
+        "tag": "1PI_K10421A",
+        "description": "ブルドンッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_05.png",
+      "equipment": {
+        "tag": "1PI_K104213",
+        "description": "ブルドッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_06.png",
+      "equipment": {
+        "tag": "1PI_K104212",
+        "description": "ブルドッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_07.png",
+      "equipment": {
+        "tag": "1PI_K104210",
+        "description": "ブルドッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_08.png",
+      "equipment": {
+        "tag": "1PI_K10429",
+        "description": "ブルドッソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_09.png",
+      "equipment": {
+        "tag": "1PI_K104217",
+        "description": "ブルドッソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_10.png",
+      "equipment": {
+        "tag": "1PI_K104215",
+        "description": "ブルドッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_11.png",
+      "equipment": {
+        "tag": "1PI_K10429A",
+        "description": "ブルドッ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_12.png",
+      "equipment": {
+        "tag": "1PI_K10420J",
+        "description": "ブルドン式|\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_13.png",
+      "equipment": {
+        "tag": "1PI_K104271",
+        "description": "TuFy\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_14.png",
+      "equipment": {
+        "tag": "1PI_K10421",
+        "description": "Tuky|\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_15.png",
+      "equipment": {
+        "tag": "1PI_K1042V_",
+        "description": "ブルドン式|\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_05_16.png",
+      "equipment": {
+        "tag": "1LIA_K1041",
+        "description": "ERI\n0~6.2m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_01.png",
+      "equipment": {
+        "tag": "13_KI0O511A",
+        "description": "ローメー\n10L/|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_02.png",
+      "equipment": {
+        "tag": "1HIC_K10511A",
+        "description": "流通式\n6.5(6~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_03.png",
+      "equipment": {
+        "tag": "1FIQA_K0521A",
+        "description": "BER\n0~200m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_04.png",
+      "equipment": {
+        "tag": "11IA_KIO531A",
+        "description": "SP:1.0NU\nO~2E"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_05.png",
+      "equipment": {
+        "tag": "1FIQA_K1052713",
+        "description": "超音波式\n0~200m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_06.png",
+      "equipment": {
+        "tag": "1TF_K105113",
+        "description": "フローメータ\n1へ10L/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_06_07.png",
+      "equipment": {
+        "tag": "10HIC_K105113",
+        "description": "流通式\n6.5(6~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_01.png",
+      "equipment": {
+        "tag": "1FIQA_K1052",
+        "description": "BER\n200m3"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_02.png",
+      "equipment": {
+        "tag": "1FIQA_K10529",
+        "description": "超音波式\n200m3"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_03.png",
+      "equipment": {
+        "tag": "13_KI0511C",
+        "description": "ローメー\n10L/|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_04.png",
+      "equipment": {
+        "tag": "1HIC_K105112",
+        "description": "MET\nSP:6.5(6~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_05.png",
+      "equipment": {
+        "tag": "1TF_K10511D",
+        "description": "フローメータ\n1へ10L/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_07_06.png",
+      "equipment": {
+        "tag": "1DHICE_K10511D",
+        "description": "AlmLy\nSP:6.5(6~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_01.png",
+      "equipment": {
+        "tag": "1FIQ_K105271",
+        "description": "BER\n200m3"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_02.png",
+      "equipment": {
+        "tag": "1FIQA_K10521J",
+        "description": "BEER\n200m*"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_03.png",
+      "equipment": {
+        "tag": "1DIA_K05318",
+        "description": "SP:1.0NU\n0へ2度"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_04.png",
+      "equipment": {
+        "tag": "1FI_KW051",
+        "description": "フローメニー2\n1へ10L/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_05.png",
+      "equipment": {
+        "tag": "1HIC_K1051",
+        "description": "MET\np6.5(6・"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_06.png",
+      "equipment": {
+        "tag": "1FI_K105110",
+        "description": "フノフローメータ\n1~10L/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_08_07.png",
+      "equipment": {
+        "tag": "1HIC_K105115",
+        "description": "ME\nSP:6.5(6~7"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_09_01.png",
+      "equipment": {
+        "tag": "17IPEN_KLO05571A",
+        "description": "(oa\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_09_02.png",
+      "equipment": {
+        "tag": "1_K05513",
+        "description": "隅膜式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_09_03.png",
+      "equipment": {
+        "tag": "1TIA_K10534",
+        "description": "AR\n0~2.7/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_01.png",
+      "equipment": {
+        "tag": "1PP_K1",
+        "description": "ブルドッソ管\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_02.png",
+      "equipment": {
+        "tag": "1F_KMAJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_03.png",
+      "equipment": {
+        "tag": "1FI_K12A",
+        "description": "OAT/Rei/ag"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_04.png",
+      "equipment": {
+        "tag": "1F_KC21AJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_05.png",
+      "equipment": {
+        "tag": "1F_K22M",
+        "description": "0A4/Rel/4"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_06.png",
+      "equipment": {
+        "tag": "1FI_KJ31AJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_07.png",
+      "equipment": {
+        "tag": "1F_K32M",
+        "description": "0Af/Rel/4s"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_08.png",
+      "equipment": {
+        "tag": "1PI_K4",
+        "description": "0~1MPa\n$EME:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_09.png",
+      "equipment": {
+        "tag": "1PI_KNEVA",
+        "description": "レンヅ:0~IMPC\n設定値:0.15MPr"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_10.png",
+      "equipment": {
+        "tag": "1FI_KN2",
+        "description": "00ヽ1000NL/mi"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_11.png",
+      "equipment": {
+        "tag": "1F_KTA",
+        "description": "26.7m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_12.png",
+      "equipment": {
+        "tag": "1FI_KNMB",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_13.png",
+      "equipment": {
+        "tag": "1F_K12B",
+        "description": "0Af/Rel/4"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_14.png",
+      "equipment": {
+        "tag": "1FI_K41CJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_15.png",
+      "equipment": {
+        "tag": "1EF_K492C",
+        "description": "AF[Rel/4.8"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_16.png",
+      "equipment": {
+        "tag": "1LS_KNE",
+        "description": "|\nフロート式"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_17.png",
+      "equipment": {
+        "tag": "1PI_K2J",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_18.png",
+      "equipment": {
+        "tag": "1FI_K41A",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_19.png",
+      "equipment": {
+        "tag": "1F_KA42A",
+        "description": "OF[Rel/4.8"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_20.png",
+      "equipment": {
+        "tag": "1FI_K21B",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_21.png",
+      "equipment": {
+        "tag": "1FI_K22B",
+        "description": "ONT/Re1/48"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_22.png",
+      "equipment": {
+        "tag": "1FI_KJ31B",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_23.png",
+      "equipment": {
+        "tag": "1FI_K32B",
+        "description": "ONT/Re1/4.8"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_24.png",
+      "equipment": {
+        "tag": "1F_K41BJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_25.png",
+      "equipment": {
+        "tag": "1FI_K42B",
+        "description": "OAT/Rel/48"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_26.png",
+      "equipment": {
+        "tag": "1F_K1CJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_27.png",
+      "equipment": {
+        "tag": "1F_K12CJ",
+        "description": "0A4/Rel/4s"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_28.png",
+      "equipment": {
+        "tag": "1F_K21CJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_29.png",
+      "equipment": {
+        "tag": "1FI_K22C",
+        "description": "OAT/Re1/48"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_30.png",
+      "equipment": {
+        "tag": "1FI_KJ1CJ",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_31.png",
+      "equipment": {
+        "tag": "1FI_KJ32C",
+        "description": "OAT/Re1/48"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_32.png",
+      "equipment": {
+        "tag": "1FI_K1BJ",
+        "description": "26.7m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_33.png",
+      "equipment": {
+        "tag": "1F_K1C",
+        "description": "26.7m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_34.png",
+      "equipment": {
+        "tag": "1PIA_K1AJY",
+        "description": "いいwwて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_35.png",
+      "equipment": {
+        "tag": "1PIA_KN2",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_36.png",
+      "equipment": {
+        "tag": "1PIA_KA1BY",
+        "description": "んいいve"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_10_37.png",
+      "equipment": {
+        "tag": "1PIA_K1CY",
+        "description": "ww"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_01.png",
+      "equipment": {
+        "tag": "1PI_KNO0731A",
+        "description": "ブルドンソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_02.png",
+      "equipment": {
+        "tag": "1LA_KX10717",
+        "description": "0~6.2m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_03.png",
+      "equipment": {
+        "tag": "1PI_K07313",
+        "description": "ブルドッソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_04.png",
+      "equipment": {
+        "tag": "1PI_KW073",
+        "description": "ブルドンソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_05.png",
+      "equipment": {
+        "tag": "1PI_K10744",
+        "description": "ブルドンソ式\n0~0.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_06.png",
+      "equipment": {
+        "tag": "1PI_K10721A",
+        "description": "ブルドッ式\n0~1.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_07.png",
+      "equipment": {
+        "tag": "1PI_K107213",
+        "description": "ブルドンソ式\n0~1.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_08.png",
+      "equipment": {
+        "tag": "1PI_K10721C",
+        "description": "ブルドッ式\n0~1.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_09.png",
+      "equipment": {
+        "tag": "1PI_K107210",
+        "description": "ブルドンソ式\n0~1.6MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_10.png",
+      "equipment": {
+        "tag": "1PI_KO0721",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_11.png",
+      "equipment": {
+        "tag": "1PI_KO72VA",
+        "description": "ブルドンソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_12.png",
+      "equipment": {
+        "tag": "1PI_K107271",
+        "description": "ブルドンソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_13.png",
+      "equipment": {
+        "tag": "1PI_K107214",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_14.png",
+      "equipment": {
+        "tag": "1PI_K0727",
+        "description": "ブルドンソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_15.png",
+      "equipment": {
+        "tag": "1PI_K107214",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_16.png",
+      "equipment": {
+        "tag": "1PI_K10721M",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_17.png",
+      "equipment": {
+        "tag": "1PI_KRIO72N",
+        "description": "ノルドノ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_18.png",
+      "equipment": {
+        "tag": "1PI_KN07210",
+        "description": "ブルドンソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_19.png",
+      "equipment": {
+        "tag": "1PI_KN072V",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_11_20.png",
+      "equipment": {
+        "tag": "1PI_KN07216",
+        "description": "ブルドッソ式\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_01.png",
+      "equipment": {
+        "tag": "1CIA_K10811A",
+        "description": "警報のみ\nS.P.:10"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_02.png",
+      "equipment": {
+        "tag": "1FI_K10811A",
+        "description": "ローメーター\n~10L/mir"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_03.png",
+      "equipment": {
+        "tag": "10_K10811A",
+        "description": "SHte]\n(7~8)"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_04.png",
+      "equipment": {
+        "tag": "1PI_KWO0811A",
+        "description": "ブルドッソ管\n0~1MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_05.png",
+      "equipment": {
+        "tag": "1PI_K10822A",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_06.png",
+      "equipment": {
+        "tag": "1PI_K10812A",
+        "description": "ブルドンソ管\n0~1MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_07.png",
+      "equipment": {
+        "tag": "1FIQ_K10831A",
+        "description": "BERR\n~\\0~600m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_08.png",
+      "equipment": {
+        "tag": "1AP_KY0825A",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_09.png",
+      "equipment": {
+        "tag": "1_KI0B8STA",
+        "description": "【表ホホ部アクリル\n10v50m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_10.png",
+      "equipment": {
+        "tag": "1TFI_K10857A",
+        "description": "(表示部アクリル\n20~100m3/"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_11.png",
+      "equipment": {
+        "tag": "1CIA_K10831A",
+        "description": "りへ5UmS/m\nS.P.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_12.png",
+      "equipment": {
+        "tag": "1PIA_K10841A",
+        "description": "こる"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_13.png",
+      "equipment": {
+        "tag": "1PI_KN0824A",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_14.png",
+      "equipment": {
+        "tag": "1TFPI_KI0825A",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_15.png",
+      "equipment": {
+        "tag": "1FI_KI108455A",
+        "description": "(表示部アクリル)\n2~20m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_16.png",
+      "equipment": {
+        "tag": "1PI_K10826A",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_17.png",
+      "equipment": {
+        "tag": "1CIA_K108313",
+        "description": "りへ35UmsS/m\nS.P.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_18.png",
+      "equipment": {
+        "tag": "1PIA_K083V3",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_19.png",
+      "equipment": {
+        "tag": "1CIA_K0831C",
+        "description": "りへJUmS/m\nS.P.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_20.png",
+      "equipment": {
+        "tag": "1PIA_K10831C",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_21.png",
+      "equipment": {
+        "tag": "1CIA_K10831D",
+        "description": "0~50mS/m\nSp.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_22.png",
+      "equipment": {
+        "tag": "1TPIA_K108310",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_23.png",
+      "equipment": {
+        "tag": "1CIA_KRI08A31",
+        "description": "りへ5UmS/m\nSpP.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_24.png",
+      "equipment": {
+        "tag": "1PIA_K083",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_25.png",
+      "equipment": {
+        "tag": "1CIA_KRI0831",
+        "description": "0~30mS/m\nS.P.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_26.png",
+      "equipment": {
+        "tag": "1PIA_KIO831F",
+        "description": "りへTMPQ\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_27.png",
+      "equipment": {
+        "tag": "1CIA_K1083V",
+        "description": "0~50mS/m\nSp.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_28.png",
+      "equipment": {
+        "tag": "1TPIA_K1083V0",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_29.png",
+      "equipment": {
+        "tag": "1CIA_K1083V4",
+        "description": "0~50mS/m\nSp10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_30.png",
+      "equipment": {
+        "tag": "1PIA_K10835V4",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_31.png",
+      "equipment": {
+        "tag": "1PIA_K10821A",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_32.png",
+      "equipment": {
+        "tag": "1PIA_K082V3",
+        "description": "0ヽ~1MPqa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_33.png",
+      "equipment": {
+        "tag": "1PIA_K108215",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_34.png",
+      "equipment": {
+        "tag": "1FIA_KI0821L",
+        "description": "リマYTMFU\nLL:0.05M"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_35.png",
+      "equipment": {
+        "tag": "1PIA_K082V",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_36.png",
+      "equipment": {
+        "tag": "1PIA_K108215",
+        "description": "0ヽ1MPqa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_37.png",
+      "equipment": {
+        "tag": "1PIA_K082VA4",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_38.png",
+      "equipment": {
+        "tag": "1FIA_KI0821D",
+        "description": "リンYTMFU\nLL:0.05M"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_39.png",
+      "equipment": {
+        "tag": "10CI_K1084VA",
+        "description": "ーー一一ココ"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_40.png",
+      "equipment": {
+        "tag": "1FE_K108427A",
+        "description": "P-062\n40~400L/min"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_41.png",
+      "equipment": {
+        "tag": "1LS_K1088",
+        "description": "春日製"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_12_42.png",
+      "equipment": {
+        "tag": "1DHIA_K1084VA",
+        "description": "登報のみ\nP.:6.5~8."
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_01.png",
+      "equipment": {
+        "tag": "171CIAN_K108113",
+        "description": "登報のみ\nS.P.:1C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_02.png",
+      "equipment": {
+        "tag": "1TF_K108113",
+        "description": "ローメーター\n>10L/mii"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_03.png",
+      "equipment": {
+        "tag": "1HC_K108113",
+        "description": "S.P.17.\n(7~8)"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_04.png",
+      "equipment": {
+        "tag": "1PI_K108113",
+        "description": "ブルドッソ管\n0~1MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_05.png",
+      "equipment": {
+        "tag": "1PI_K108271",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_06.png",
+      "equipment": {
+        "tag": "1PE_K108123",
+        "description": "ブルドッソ管\n0~1MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_07.png",
+      "equipment": {
+        "tag": "1FIC_K083V3",
+        "description": "超音波式\n600m3"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_08.png",
+      "equipment": {
+        "tag": "1PI_K10821",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_09.png",
+      "equipment": {
+        "tag": "1_K1083571",
+        "description": "表示部アクリ,\n0~50m3/"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_10.png",
+      "equipment": {
+        "tag": "1FI_K108371",
+        "description": "(表示部アクリル\n20~100m3/"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_11.png",
+      "equipment": {
+        "tag": "1C_KF10837",
+        "description": "0~50mS/m\nSP10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_12.png",
+      "equipment": {
+        "tag": "1PI_KF108",
+        "description": "E"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_13.png",
+      "equipment": {
+        "tag": "1PI_K1082741",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_14.png",
+      "equipment": {
+        "tag": "1PI_K10825I",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_15.png",
+      "equipment": {
+        "tag": "1TF_K10835J",
+        "description": "表示部アクリル)\n2~20m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_16.png",
+      "equipment": {
+        "tag": "1TP_K10826",
+        "description": "ブルドッソ管\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_17.png",
+      "equipment": {
+        "tag": "1CIA_K10831J",
+        "description": "~50mS/\nP.10mS,"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_18.png",
+      "equipment": {
+        "tag": "1PIA_KW083",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_19.png",
+      "equipment": {
+        "tag": "1CIA_K1083VK",
+        "description": "~50mS/\nP.10mS,"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_20.png",
+      "equipment": {
+        "tag": "1PIA_K083VK",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_21.png",
+      "equipment": {
+        "tag": "1CIA_KRI0831L",
+        "description": "り~50UmS/m\nSP.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_22.png",
+      "equipment": {
+        "tag": "1PIA_K10837_",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_23.png",
+      "equipment": {
+        "tag": "1CIA_KI0831M",
+        "description": "0~30mS/m\nS.P.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_24.png",
+      "equipment": {
+        "tag": "1PIA_K10831M",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_25.png",
+      "equipment": {
+        "tag": "1CIA_K1083VN",
+        "description": "0~50mS/m\nSp.10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_26.png",
+      "equipment": {
+        "tag": "1TFIA_KIO08AITN",
+        "description": "りへTMPQ\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_27.png",
+      "equipment": {
+        "tag": "1CIA_K108310",
+        "description": "0~50mS/m\nSp10mS/n"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_28.png",
+      "equipment": {
+        "tag": "1PIA_K108410",
+        "description": "0~1MPa\nHH:0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_29.png",
+      "equipment": {
+        "tag": "1PI_K108271",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_30.png",
+      "equipment": {
+        "tag": "1PA_KW082VJ",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_31.png",
+      "equipment": {
+        "tag": "1PIA_K082VK",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_32.png",
+      "equipment": {
+        "tag": "1PIA_K0821M",
+        "description": "リンツTMPFOQ\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_33.png",
+      "equipment": {
+        "tag": "1PIA_K108271N",
+        "description": "0ヽ1MPqa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_34.png",
+      "equipment": {
+        "tag": "1PIA_K08210",
+        "description": "0~1MPa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_35.png",
+      "equipment": {
+        "tag": "1PIA_K10821",
+        "description": "りヘTMPQa\nLL:0.05MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_36.png",
+      "equipment": {
+        "tag": "1OCI_K108413",
+        "description": "rr"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_37.png",
+      "equipment": {
+        "tag": "1TF_K108473",
+        "description": "Uo2\n~400L/mir"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_13_38.png",
+      "equipment": {
+        "tag": "1DHIA_K1084V3",
+        "description": "登報のみ\n.P.:6.5v8."
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_01.png",
+      "equipment": {
+        "tag": "1LIA_KX1091",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_02.png",
+      "equipment": {
+        "tag": "1LS_K1094",
+        "description": "\\\nリード式"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_03.png",
+      "equipment": {
+        "tag": "1FI_K10954",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_04.png",
+      "equipment": {
+        "tag": "1PI_K10957",
+        "description": "Twky\n0~1.0MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_05.png",
+      "equipment": {
+        "tag": "1PI_KL0921A",
+        "description": "ブルドッソ式\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_06.png",
+      "equipment": {
+        "tag": "1PO_K109213",
+        "description": "ブルドン式\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_07.png",
+      "equipment": {
+        "tag": "1PI_K109212",
+        "description": "ブルドン式\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_08.png",
+      "equipment": {
+        "tag": "1PI_K09210",
+        "description": "Tuky\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_09.png",
+      "equipment": {
+        "tag": "1PI_K10921",
+        "description": "ブルドンソ式\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_10.png",
+      "equipment": {
+        "tag": "1TP_KI0921",
+        "description": "ブルドッソ式\n0~3MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_11.png",
+      "equipment": {
+        "tag": "1HIC_K10924",
+        "description": "fit7vB\nSP:5.5"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_12.png",
+      "equipment": {
+        "tag": "1FI_K1092",
+        "description": "ローメーター\nへ10L/mi"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_13.png",
+      "equipment": {
+        "tag": "1CA_K10924",
+        "description": "警報のみ\n0~5S/m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_14.png",
+      "equipment": {
+        "tag": "1HI_KX1095Y",
+        "description": "ーー"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_14_15.png",
+      "equipment": {
+        "tag": "1TF_KY10957",
+        "description": "ペーヘー\nhd"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_01.png",
+      "equipment": {
+        "tag": "1TH_K11031A",
+        "description": "\\/haw.7フラ\n10~50m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_02.png",
+      "equipment": {
+        "tag": "1TF_KL1032A",
+        "description": "(表示部:アクリル)\n20~100m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_03.png",
+      "equipment": {
+        "tag": "1CIA_KI1031A",
+        "description": ""
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_04.png",
+      "equipment": {
+        "tag": "1TPA_K11031A",
+        "description": "="
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_05.png",
+      "equipment": {
+        "tag": "1PI_K1024A",
+        "description": "ブルドッソ管\n0~2MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_06.png",
+      "equipment": {
+        "tag": "1TF_K1033A",
+        "description": "2~20md/n\n9.6m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_07.png",
+      "equipment": {
+        "tag": "1PI_K11023A",
+        "description": "ブルドッソ管\n0~2MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_08.png",
+      "equipment": {
+        "tag": "1TP_KRIT025A",
+        "description": "ブルドンソ管\n0~2MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_09.png",
+      "equipment": {
+        "tag": "1FC_K11037",
+        "description": "Max;240m3/h\n0~300m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_10.png",
+      "equipment": {
+        "tag": "1_KX11047",
+        "description": "S.P.:6.0\n(5.5~6.0)"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_11.png",
+      "equipment": {
+        "tag": "141_KY11044",
+        "description": "Max:60m3/\n0~100m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_12.png",
+      "equipment": {
+        "tag": "1PI_KU1026A",
+        "description": "ブルドンソ管\n0~2MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_13.png",
+      "equipment": {
+        "tag": "1CIA_K110313",
+        "description": "0~200mS\nS.P.:70m!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_14.png",
+      "equipment": {
+        "tag": "1PIA_K1103113",
+        "description": "0~1MPa\nHH:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_15.png",
+      "equipment": {
+        "tag": "1CIA_K10310",
+        "description": "0~200mS\nS.P.:70m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_16.png",
+      "equipment": {
+        "tag": "1PIA_K10310",
+        "description": "0~1MPa\niH:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_17.png",
+      "equipment": {
+        "tag": "1CIA_K1031D",
+        "description": "0~200mS\nS.P.:70m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_18.png",
+      "equipment": {
+        "tag": "1TPIA_K11031D",
+        "description": "りヘへ「MPQa\n1H:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_19.png",
+      "equipment": {
+        "tag": "1CIA_KJ11037",
+        "description": "0~200mS\nS.P.:70m!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_20.png",
+      "equipment": {
+        "tag": "1PIA_KJ10315",
+        "description": "0~1MPa\n1H:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_21.png",
+      "equipment": {
+        "tag": "1CIA_K11031",
+        "description": "0~200mS\nS.P.:70m"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_22.png",
+      "equipment": {
+        "tag": "1PIA_K1031",
+        "description": "0~1MPa\n1H:0.5MPa"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_15_23.png",
+      "equipment": {
+        "tag": "1_KI1034A",
+        "description": "リピ/「\n2.8m3/h"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_01.png",
+      "equipment": {
+        "tag": "1SAAN_KCONV",
+        "description": "1"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_02.png",
+      "equipment": {
+        "tag": "1PI_K11111A",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_03.png",
+      "equipment": {
+        "tag": "111_KIT111A",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_04.png",
+      "equipment": {
+        "tag": "1PN_K11113A",
+        "description": "0~0.6M"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_05.png",
+      "equipment": {
+        "tag": "1SIN_K11113A",
+        "description": "on\n0~500"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_06.png",
+      "equipment": {
+        "tag": "1SIN_K11114A",
+        "description": "4\n0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_07.png",
+      "equipment": {
+        "tag": "11_K11112A",
+        "description": "0~50c"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_08.png",
+      "equipment": {
+        "tag": "1PI_K11112A",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_09.png",
+      "equipment": {
+        "tag": "1APN_KJ1114A",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_10.png",
+      "equipment": {
+        "tag": "1TIA_KFA1111A",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_11.png",
+      "equipment": {
+        "tag": "1T1TIA_KI11134",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_12.png",
+      "equipment": {
+        "tag": "1T1TIA_KJ1101A",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_13.png",
+      "equipment": {
+        "tag": "171A_K11102A",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_14.png",
+      "equipment": {
+        "tag": "1THQ_K11121A",
+        "description": "超音波式\n0~600m3/|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_15.png",
+      "equipment": {
+        "tag": "1PI_K11121A",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_16.png",
+      "equipment": {
+        "tag": "111_K11121A",
+        "description": "0~500"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_17.png",
+      "equipment": {
+        "tag": "1JPN_KI11123A",
+        "description": "0~0.6M"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_18.png",
+      "equipment": {
+        "tag": "1ZTE_K11123A",
+        "description": "OA\n0~50tC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_19.png",
+      "equipment": {
+        "tag": "1FY_KI11124A",
+        "description": "i|uu\n40~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_20.png",
+      "equipment": {
+        "tag": "11_KI1122A",
+        "description": "0~500"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_21.png",
+      "equipment": {
+        "tag": "1PI_K11122A",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_22.png",
+      "equipment": {
+        "tag": "1PN_KRI1124A",
+        "description": "0~0.6"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_23.png",
+      "equipment": {
+        "tag": "1TICA_KI1121A4",
+        "description": "!\n|\n0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_24.png",
+      "equipment": {
+        "tag": "1TICA_KI11213",
+        "description": "|\n0vbog"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_25.png",
+      "equipment": {
+        "tag": "1PI_K1111148",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_26.png",
+      "equipment": {
+        "tag": "11_K1111148",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_27.png",
+      "equipment": {
+        "tag": "1PA_K111133",
+        "description": "0~0.6"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_28.png",
+      "equipment": {
+        "tag": "1SIN_K111133",
+        "description": "on\n0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_29.png",
+      "equipment": {
+        "tag": "1YENI_KR1111448",
+        "description": "ツンo50て"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_30.png",
+      "equipment": {
+        "tag": "111_KRI11128",
+        "description": "0~500"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_31.png",
+      "equipment": {
+        "tag": "1PI_K111128",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_32.png",
+      "equipment": {
+        "tag": "1AP_K1111483",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_33.png",
+      "equipment": {
+        "tag": "1PI_K111218",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_34.png",
+      "equipment": {
+        "tag": "1TI_K111213",
+        "description": "0~50Cて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_35.png",
+      "equipment": {
+        "tag": "17PIN_K111233",
+        "description": "0~0.06)"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_36.png",
+      "equipment": {
+        "tag": "1ZTE_K111233",
+        "description": "OA\n0~50tC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_37.png",
+      "equipment": {
+        "tag": "1FY_K111243",
+        "description": "aロローーー一一一\n40~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_38.png",
+      "equipment": {
+        "tag": "11_K111228",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_39.png",
+      "equipment": {
+        "tag": "1PI_K112283",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_40.png",
+      "equipment": {
+        "tag": "171PIN_K1112413",
+        "description": "0~0.6)"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_41.png",
+      "equipment": {
+        "tag": "1SAAN_KCONV",
+        "description": "}"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_42.png",
+      "equipment": {
+        "tag": "1SAAN_KCONV",
+        "description": "}"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_43.png",
+      "equipment": {
+        "tag": "1SAAN_KCONV",
+        "description": "1"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_44.png",
+      "equipment": {
+        "tag": "1THA_KI11112A",
+        "description": "0~100T"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_45.png",
+      "equipment": {
+        "tag": "1T1TIA_KI11133",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_16_46.png",
+      "equipment": {
+        "tag": "1CLI_KYINMNHK",
+        "description": "りへ5mg/L"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_01.png",
+      "equipment": {
+        "tag": "1AA_KAVY",
+        "description": "1"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_02.png",
+      "equipment": {
+        "tag": "1PI_K111117",
+        "description": "~0.6MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_03.png",
+      "equipment": {
+        "tag": "171_KFI11110",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_04.png",
+      "equipment": {
+        "tag": "1PN_K111135",
+        "description": "0~0.6"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_05.png",
+      "equipment": {
+        "tag": "1SIN_K111135",
+        "description": "on\n0~500"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_06.png",
+      "equipment": {
+        "tag": "1SN_K11114C",
+        "description": "4\n0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_07.png",
+      "equipment": {
+        "tag": "1TI_KJ11120",
+        "description": "0v50Cて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_08.png",
+      "equipment": {
+        "tag": "1TP_KRIN12L",
+        "description": "~0.6MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_09.png",
+      "equipment": {
+        "tag": "1PI_KI11140",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_10.png",
+      "equipment": {
+        "tag": "171A_KFIT",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_11.png",
+      "equipment": {
+        "tag": "1T1TIA_K11130C",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_12.png",
+      "equipment": {
+        "tag": "1THA_K111013",
+        "description": "0~100T"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_13.png",
+      "equipment": {
+        "tag": "1THA_K111028",
+        "description": "0^100c"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_14.png",
+      "equipment": {
+        "tag": "1TR1Q_K111213",
+        "description": "BERR\n“600m?"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_15.png",
+      "equipment": {
+        "tag": "1PI_K111215",
+        "description": "~0.6MF"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_16.png",
+      "equipment": {
+        "tag": "11_KI111210",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_17.png",
+      "equipment": {
+        "tag": "1PI_K11230",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_18.png",
+      "equipment": {
+        "tag": "1TI_K11230",
+        "description": "OA\n0~50cC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_19.png",
+      "equipment": {
+        "tag": "1ATI_K1112402",
+        "description": "]ー一一\n0v50Cて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_20.png",
+      "equipment": {
+        "tag": "111_K11122L",
+        "description": "0v50Cて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_21.png",
+      "equipment": {
+        "tag": "1PI_KW11220",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_22.png",
+      "equipment": {
+        "tag": "1PI_K1112402",
+        "description": "0~0.6l"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_23.png",
+      "equipment": {
+        "tag": "1TICA_KJ11210",
+        "description": "|\n|\n0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_24.png",
+      "equipment": {
+        "tag": "1TICA_KF112",
+        "description": "|\nhod"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_25.png",
+      "equipment": {
+        "tag": "1PI_KFI11115",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_26.png",
+      "equipment": {
+        "tag": "11_K111119",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_27.png",
+      "equipment": {
+        "tag": "1PA_K111139",
+        "description": "0~0.6"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_28.png",
+      "equipment": {
+        "tag": "1SN_K111139",
+        "description": "on\n0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_29.png",
+      "equipment": {
+        "tag": "1SN_K111149",
+        "description": "ローーー一一一\nope"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_30.png",
+      "equipment": {
+        "tag": "11_K111120",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_31.png",
+      "equipment": {
+        "tag": "1PI_K111120",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_32.png",
+      "equipment": {
+        "tag": "1PN_K111149",
+        "description": "0~0.6"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_33.png",
+      "equipment": {
+        "tag": "1PI_K11121D",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_34.png",
+      "equipment": {
+        "tag": "11_K11121D",
+        "description": "0~50C"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_35.png",
+      "equipment": {
+        "tag": "1PIN_K11123D",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_36.png",
+      "equipment": {
+        "tag": "1ZATEN_K11123D",
+        "description": "OA\n0~50cC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_37.png",
+      "equipment": {
+        "tag": "1FE_K111240D",
+        "description": "Vee\n0~50TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_38.png",
+      "equipment": {
+        "tag": "111_K111220",
+        "description": "0v50Cて"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_39.png",
+      "equipment": {
+        "tag": "1PI_K1122D",
+        "description": "~0.6MP"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_40.png",
+      "equipment": {
+        "tag": "17PI_K1124D",
+        "description": "0~0.6!"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_41.png",
+      "equipment": {
+        "tag": "1AA_KVV",
+        "description": "}"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_42.png",
+      "equipment": {
+        "tag": "1JANN_KVY",
+        "description": "i"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_43.png",
+      "equipment": {
+        "tag": "1SAAN_KCONV",
+        "description": "|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_44.png",
+      "equipment": {
+        "tag": "1THA_K111139D",
+        "description": "0^100c"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_45.png",
+      "equipment": {
+        "tag": "1CLI_KFIT11115",
+        "description": "0~5mg/L"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_17_46.png",
+      "equipment": {
+        "tag": "1TIA_KF111128",
+        "description": "0~100TC"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_18_01.png",
+      "equipment": {
+        "tag": "1_K1221A",
+        "description": "FEE=\n0~0.6MPa=|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_18_02.png",
+      "equipment": {
+        "tag": "1_K12215",
+        "description": "FEE=\n0~0.6MPa=|"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_18_03.png",
+      "equipment": {
+        "tag": "1LSA_K1120",
+        "description": "リード式"
+      }
+    },
+    {
+      "img_name": "roi_crops_centered_v2\\circle_18_04.png",
+      "equipment": {
+        "tag": "1AF_K1122",
+        "description": "アクリル\n4m3/h"
+      }
+    }
+  ]
+}

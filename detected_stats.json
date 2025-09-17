@@ -1,0 +1,18 @@
+{
+  "note": "values derived from circle detection on page 1",
+  "peaks": [
+    [
+      12.5,
+      16
+    ],
+    [
+      8.5,
+      14
+    ]
+  ],
+  "selection": {
+    "target_peak_radius": 12.5,
+    "tolerance_percent": 10,
+    "selected_count": 16
+  }
+}

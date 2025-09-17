@@ -1,0 +1,166 @@
+[
+  {
+    "id": "rect_1",
+    "text": "客先工場",
+    "before": [
+      "rect_6",
+      "rect_2",
+      "rect_8"
+    ],
+    "after": [],
+    "equipment": []
+  },
+  {
+    "id": "rect_2",
+    "text": "No2UPW サブタンク P P P",
+    "before": [],
+    "after": [
+      "rect_8",
+      "rect_11",
+      "rect_1"
+    ],
+    "equipment": [
+      {
+        "eq_id": "eq_5",
+        "name": "P"
+      },
+      {
+        "eq_id": "eq_6",
+        "name": "P"
+      },
+      {
+        "eq_id": "eq_7",
+        "name": "P"
+      },
+      {
+        "eq_id": "eq_8",
+        "name": "P"
+      }
+    ]
+  },
+  {
+    "id": "rect_3",
+    "text": "No2UPW 冷却器",
+    "before": [],
+    "after": [
+      "rect_4"
+    ],
+    "equipment": []
+  },
+  {
+    "id": "rect_4",
+    "text": "No2UPW UV殺菌器",
+    "before": [
+      "rect_3"
+    ],
+    "after": [
+      "rect_5"
+    ],
+    "equipment": []
+  },
+  {
+    "id": "rect_5",
+    "text": "No2UPW 脱気膜",
+    "before": [
+      "rect_4"
+    ],
+    "after": [
+      "rect_6"
+    ],
+    "equipment": [
+      {
+        "eq_id": "eq_3",
+        "name": "VP"
+      },
+      {
+        "eq_id": "eq_4",
+        "name": "VP"
+      }
+    ]
+  },
+  {
+    "id": "rect_6",
+    "text": "No2UPW 溶解膜",
+    "before": [
+      "rect_5"
+    ],
+    "after": [
+      "rect_1",
+      "rect_7"
+    ],
+    "equipment": [
+      {
+        "eq_id": "eq_1",
+        "name": "P"
+      },
+      {
+        "eq_id": "eq_2",
+        "name": "P"
+      }
+    ]
+  },
+  {
+    "id": "rect_7",
+    "text": "No2UPW 上層 Gデミナー",
+    "before": [
+      "rect_6"
+    ],
+    "after": [
+      "rect_8"
+    ],
+    "equipment": []
+  },
+  {
+    "id": "rect_8",
+    "text": "No2UPW 上層UF",
+    "before": [
+      "rect_2",
+      "rect_7"
+    ],
+    "after": [
+      "rect_1"
+    ],
+    "equipment": []
+  },
+  {
+    "id": "rect_9",
+    "text": "No2UPW 下層 Gデミナー",
+    "before": [],
+    "after": [],
+    "equipment": []
+  },
+  {
+    "id": "rect_10",
+    "text": "No2UPW 下層UF",
+    "before": [],
+    "after": [],
+    "equipment": []
+  },
+  {
+    "id": "rect_11",
+    "text": "No2DIW 冷却器",
+    "before": [
+      "rect_2"
+    ],
+    "after": [
+      "rect_12"
+    ],
+    "equipment": []
+  },
+  {
+    "id": "rect_12",
+    "text": "No2DIW UV殺菌器",
+    "before": [
+      "rect_11"
+    ],
+    "after": [],
+    "equipment": []
+  },
+  {
+    "id": "rect_13",
+    "text": "No2DIW UF",
+    "before": [],
+    "after": [],
+    "equipment": []
+  }
+]

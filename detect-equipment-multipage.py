@@ -3,7 +3,7 @@ import fitz, os
 from pathlib import Path
 import numpy as np, json, zipfile
 
-pdf_path = 'K1-K0551_K0555_BHF排水処理設備_REV.3.pdf'
+pdf_path = 'K1-K0101_K0112_除害HF排水回収設備_REV.3.pdf'
 #エンジフローサンプル(チェック済) .pdf'
 assert os.path.exists(pdf_path)
 
@@ -12,6 +12,15 @@ out_dir = Path('roi_crops_centered_v2')
 out_dir.mkdir(exist_ok=True)
 zoom = 4.0
 meta = []
+
+def is_circle_like(d):
+    rect = d.get('rect')
+    if not rect:
+        return False
+    w = float(rect.width)
+    h = float(rect.height)
+    ratio = min(w, h) / max(w, h)
+    return 0.98 <= ratio <= 1.02  # 円形に近いかどうか
 
 for page_num, page in enumerate(doc, start=1):
     drawings = page.get_drawings()
@@ -35,6 +44,10 @@ for page_num, page in enumerate(doc, start=1):
             continue
         kinds = {it[0] for it in (d.get('items') or [])}
         if 'c' not in kinds and 'qu' not in kinds:
+            continue
+        if 'r' in kinds or (ratio > 0.95 and ratio < 1.05 and not is_circle_like(d)):
+            continue
+        if 'qu' in kinds:
             continue
         selected.append((rect.x0 + w/2, rect.y0 + h/2, 0.5 * min(w, h)))
 

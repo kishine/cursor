@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>DXF Arrow Visualization</title>
+  <style>
+    .point { cursor: pointer; }
+    .highlight { stroke: red !important; fill: red !important; }
+  </style>
+</head>
+<body>
+  <h2>DXF Arrow Path Visualization</h2>
+  <svg width="564.0" height="322.0" viewBox="294.0 -152.0 564.0 322.0" xmlns="http://www.w3.org/2000/svg">
+
+    <line id="arrow0" x1="746.0" y1="38.0" x2="808.0" y2="38.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start0" class="point" cx="746.0" cy="38.0" r="4" fill="blue" onmouseover="highlightPath(0)" onmouseout="clearHighlight()" />
+    <circle id="end0" class="point" cx="808.0" cy="38.0" r="4" fill="green" onmouseover="highlightPath(0)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow1" x1="746.0" y1="46.0" x2="808.0" y2="46.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start1" class="point" cx="746.0" cy="46.0" r="4" fill="blue" onmouseover="highlightPath(1)" onmouseout="clearHighlight()" />
+    <circle id="end1" class="point" cx="808.0" cy="46.0" r="4" fill="green" onmouseover="highlightPath(1)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow2" x1="746.0" y1="54.0" x2="808.0" y2="54.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start2" class="point" cx="746.0" cy="54.0" r="4" fill="blue" onmouseover="highlightPath(2)" onmouseout="clearHighlight()" />
+    <circle id="end2" class="point" cx="808.0" cy="54.0" r="4" fill="green" onmouseover="highlightPath(2)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow3" x1="746.0" y1="62.0" x2="808.0" y2="62.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start3" class="point" cx="746.0" cy="62.0" r="4" fill="blue" onmouseover="highlightPath(3)" onmouseout="clearHighlight()" />
+    <circle id="end3" class="point" cx="808.0" cy="62.0" r="4" fill="green" onmouseover="highlightPath(3)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow4" x1="746.0" y1="70.0" x2="808.0" y2="70.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start4" class="point" cx="746.0" cy="70.0" r="4" fill="blue" onmouseover="highlightPath(4)" onmouseout="clearHighlight()" />
+    <circle id="end4" class="point" cx="808.0" cy="70.0" r="4" fill="green" onmouseover="highlightPath(4)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow5" x1="746.0" y1="78.0" x2="808.0" y2="78.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start5" class="point" cx="746.0" cy="78.0" r="4" fill="blue" onmouseover="highlightPath(5)" onmouseout="clearHighlight()" />
+    <circle id="end5" class="point" cx="808.0" cy="78.0" r="4" fill="green" onmouseover="highlightPath(5)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow6" x1="746.0" y1="86.0" x2="808.0" y2="86.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start6" class="point" cx="746.0" cy="86.0" r="4" fill="blue" onmouseover="highlightPath(6)" onmouseout="clearHighlight()" />
+    <circle id="end6" class="point" cx="808.0" cy="86.0" r="4" fill="green" onmouseover="highlightPath(6)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow7" x1="746.0" y1="94.0" x2="808.0" y2="94.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start7" class="point" cx="746.0" cy="94.0" r="4" fill="blue" onmouseover="highlightPath(7)" onmouseout="clearHighlight()" />
+    <circle id="end7" class="point" cx="808.0" cy="94.0" r="4" fill="green" onmouseover="highlightPath(7)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow8" x1="746.0" y1="102.0" x2="808.0" y2="102.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start8" class="point" cx="746.0" cy="102.0" r="4" fill="blue" onmouseover="highlightPath(8)" onmouseout="clearHighlight()" />
+    <circle id="end8" class="point" cx="808.0" cy="102.0" r="4" fill="green" onmouseover="highlightPath(8)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow9" x1="632.0" y1="38.0" x2="694.0" y2="38.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start9" class="point" cx="632.0" cy="38.0" r="4" fill="blue" onmouseover="highlightPath(9)" onmouseout="clearHighlight()" />
+    <circle id="end9" class="point" cx="694.0" cy="38.0" r="4" fill="green" onmouseover="highlightPath(9)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow10" x1="632.0" y1="46.0" x2="694.0" y2="46.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start10" class="point" cx="632.0" cy="46.0" r="4" fill="blue" onmouseover="highlightPath(10)" onmouseout="clearHighlight()" />
+    <circle id="end10" class="point" cx="694.0" cy="46.0" r="4" fill="green" onmouseover="highlightPath(10)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow11" x1="632.0" y1="54.0" x2="694.0" y2="54.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start11" class="point" cx="632.0" cy="54.0" r="4" fill="blue" onmouseover="highlightPath(11)" onmouseout="clearHighlight()" />
+    <circle id="end11" class="point" cx="694.0" cy="54.0" r="4" fill="green" onmouseover="highlightPath(11)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow12" x1="632.0" y1="62.0" x2="694.0" y2="62.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start12" class="point" cx="632.0" cy="62.0" r="4" fill="blue" onmouseover="highlightPath(12)" onmouseout="clearHighlight()" />
+    <circle id="end12" class="point" cx="694.0" cy="62.0" r="4" fill="green" onmouseover="highlightPath(12)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow13" x1="632.0" y1="70.0" x2="694.0" y2="70.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start13" class="point" cx="632.0" cy="70.0" r="4" fill="blue" onmouseover="highlightPath(13)" onmouseout="clearHighlight()" />
+    <circle id="end13" class="point" cx="694.0" cy="70.0" r="4" fill="green" onmouseover="highlightPath(13)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow14" x1="632.0" y1="78.0" x2="694.0" y2="78.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start14" class="point" cx="632.0" cy="78.0" r="4" fill="blue" onmouseover="highlightPath(14)" onmouseout="clearHighlight()" />
+    <circle id="end14" class="point" cx="694.0" cy="78.0" r="4" fill="green" onmouseover="highlightPath(14)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow15" x1="632.0" y1="86.0" x2="694.0" y2="86.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start15" class="point" cx="632.0" cy="86.0" r="4" fill="blue" onmouseover="highlightPath(15)" onmouseout="clearHighlight()" />
+    <circle id="end15" class="point" cx="694.0" cy="86.0" r="4" fill="green" onmouseover="highlightPath(15)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow16" x1="632.0" y1="94.0" x2="694.0" y2="94.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start16" class="point" cx="632.0" cy="94.0" r="4" fill="blue" onmouseover="highlightPath(16)" onmouseout="clearHighlight()" />
+    <circle id="end16" class="point" cx="694.0" cy="94.0" r="4" fill="green" onmouseover="highlightPath(16)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow17" x1="632.0" y1="102.0" x2="694.0" y2="102.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start17" class="point" cx="632.0" cy="102.0" r="4" fill="blue" onmouseover="highlightPath(17)" onmouseout="clearHighlight()" />
+    <circle id="end17" class="point" cx="694.0" cy="102.0" r="4" fill="green" onmouseover="highlightPath(17)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow18" x1="666.0" y1="-120.0" x2="732.0" y2="-120.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start18" class="point" cx="666.0" cy="-120.0" r="4" fill="blue" onmouseover="highlightPath(18)" onmouseout="clearHighlight()" />
+    <circle id="end18" class="point" cx="732.0" cy="-120.0" r="4" fill="green" onmouseover="highlightPath(18)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow19" x1="666.0" y1="-112.0" x2="732.0" y2="-112.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start19" class="point" cx="666.0" cy="-112.0" r="4" fill="blue" onmouseover="highlightPath(19)" onmouseout="clearHighlight()" />
+    <circle id="end19" class="point" cx="732.0" cy="-112.0" r="4" fill="green" onmouseover="highlightPath(19)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow20" x1="666.0" y1="-104.0" x2="732.0" y2="-104.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start20" class="point" cx="666.0" cy="-104.0" r="4" fill="blue" onmouseover="highlightPath(20)" onmouseout="clearHighlight()" />
+    <circle id="end20" class="point" cx="732.0" cy="-104.0" r="4" fill="green" onmouseover="highlightPath(20)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow21" x1="666.0" y1="-96.0" x2="732.0" y2="-96.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start21" class="point" cx="666.0" cy="-96.0" r="4" fill="blue" onmouseover="highlightPath(21)" onmouseout="clearHighlight()" />
+    <circle id="end21" class="point" cx="732.0" cy="-96.0" r="4" fill="green" onmouseover="highlightPath(21)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow22" x1="666.0" y1="-88.0" x2="732.0" y2="-88.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start22" class="point" cx="666.0" cy="-88.0" r="4" fill="blue" onmouseover="highlightPath(22)" onmouseout="clearHighlight()" />
+    <circle id="end22" class="point" cx="732.0" cy="-88.0" r="4" fill="green" onmouseover="highlightPath(22)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow23" x1="666.0" y1="-80.0" x2="732.0" y2="-80.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start23" class="point" cx="666.0" cy="-80.0" r="4" fill="blue" onmouseover="highlightPath(23)" onmouseout="clearHighlight()" />
+    <circle id="end23" class="point" cx="732.0" cy="-80.0" r="4" fill="green" onmouseover="highlightPath(23)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow24" x1="666.0" y1="-72.0" x2="732.0" y2="-72.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start24" class="point" cx="666.0" cy="-72.0" r="4" fill="blue" onmouseover="highlightPath(24)" onmouseout="clearHighlight()" />
+    <circle id="end24" class="point" cx="732.0" cy="-72.0" r="4" fill="green" onmouseover="highlightPath(24)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow25" x1="666.0" y1="-64.0" x2="732.0" y2="-64.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start25" class="point" cx="666.0" cy="-64.0" r="4" fill="blue" onmouseover="highlightPath(25)" onmouseout="clearHighlight()" />
+    <circle id="end25" class="point" cx="732.0" cy="-64.0" r="4" fill="green" onmouseover="highlightPath(25)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow26" x1="666.0" y1="-56.0" x2="732.0" y2="-56.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start26" class="point" cx="666.0" cy="-56.0" r="4" fill="blue" onmouseover="highlightPath(26)" onmouseout="clearHighlight()" />
+    <circle id="end26" class="point" cx="732.0" cy="-56.0" r="4" fill="green" onmouseover="highlightPath(26)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow27" x1="666.0" y1="-48.0" x2="732.0" y2="-48.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start27" class="point" cx="666.0" cy="-48.0" r="4" fill="blue" onmouseover="highlightPath(27)" onmouseout="clearHighlight()" />
+    <circle id="end27" class="point" cx="732.0" cy="-48.0" r="4" fill="green" onmouseover="highlightPath(27)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow28" x1="666.0" y1="-40.0" x2="732.0" y2="-40.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start28" class="point" cx="666.0" cy="-40.0" r="4" fill="blue" onmouseover="highlightPath(28)" onmouseout="clearHighlight()" />
+    <circle id="end28" class="point" cx="732.0" cy="-40.0" r="4" fill="green" onmouseover="highlightPath(28)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow29" x1="666.0" y1="-32.0" x2="732.0" y2="-32.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start29" class="point" cx="666.0" cy="-32.0" r="4" fill="blue" onmouseover="highlightPath(29)" onmouseout="clearHighlight()" />
+    <circle id="end29" class="point" cx="732.0" cy="-32.0" r="4" fill="green" onmouseover="highlightPath(29)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow30" x1="344.0" y1="-118.0" x2="394.0" y2="-118.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start30" class="point" cx="344.0" cy="-118.0" r="4" fill="blue" onmouseover="highlightPath(30)" onmouseout="clearHighlight()" />
+    <circle id="end30" class="point" cx="394.0" cy="-118.0" r="4" fill="green" onmouseover="highlightPath(30)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow31" x1="344.0" y1="-110.0" x2="394.0" y2="-110.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start31" class="point" cx="344.0" cy="-110.0" r="4" fill="blue" onmouseover="highlightPath(31)" onmouseout="clearHighlight()" />
+    <circle id="end31" class="point" cx="394.0" cy="-110.0" r="4" fill="green" onmouseover="highlightPath(31)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow32" x1="344.0" y1="-102.0" x2="394.0" y2="-102.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start32" class="point" cx="344.0" cy="-102.0" r="4" fill="blue" onmouseover="highlightPath(32)" onmouseout="clearHighlight()" />
+    <circle id="end32" class="point" cx="394.0" cy="-102.0" r="4" fill="green" onmouseover="highlightPath(32)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow33" x1="344.0" y1="-94.0" x2="394.0" y2="-94.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start33" class="point" cx="344.0" cy="-94.0" r="4" fill="blue" onmouseover="highlightPath(33)" onmouseout="clearHighlight()" />
+    <circle id="end33" class="point" cx="394.0" cy="-94.0" r="4" fill="green" onmouseover="highlightPath(33)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow34" x1="344.0" y1="-86.0" x2="394.0" y2="-86.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start34" class="point" cx="344.0" cy="-86.0" r="4" fill="blue" onmouseover="highlightPath(34)" onmouseout="clearHighlight()" />
+    <circle id="end34" class="point" cx="394.0" cy="-86.0" r="4" fill="green" onmouseover="highlightPath(34)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow35" x1="344.0" y1="-78.0" x2="394.0" y2="-78.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start35" class="point" cx="344.0" cy="-78.0" r="4" fill="blue" onmouseover="highlightPath(35)" onmouseout="clearHighlight()" />
+    <circle id="end35" class="point" cx="394.0" cy="-78.0" r="4" fill="green" onmouseover="highlightPath(35)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow36" x1="344.0" y1="-70.0" x2="394.0" y2="-70.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start36" class="point" cx="344.0" cy="-70.0" r="4" fill="blue" onmouseover="highlightPath(36)" onmouseout="clearHighlight()" />
+    <circle id="end36" class="point" cx="394.0" cy="-70.0" r="4" fill="green" onmouseover="highlightPath(36)" onmouseout="clearHighlight()" />
+    
+    <line id="arrow37" x1="344.0" y1="-62.0" x2="394.0" y2="-62.0" stroke="black" stroke-width="2" marker-end="url(#arrowhead)" />
+    <circle id="start37" class="point" cx="344.0" cy="-62.0" r="4" fill="blue" onmouseover="highlightPath(37)" onmouseout="clearHighlight()" />
+    <circle id="end37" class="point" cx="394.0" cy="-62.0" r="4" fill="green" onmouseover="highlightPath(37)" onmouseout="clearHighlight()" />
+    
+    <defs>
+      <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+      </marker>
+    </defs>
+  </svg>
+
+  <script>
+    function highlightPath(index) {
+      document.getElementById("arrow" + index).classList.add("highlight");
+      document.getElementById("start" + index).classList.add("highlight");
+      document.getElementById("end" + index).classList.add("highlight");
+    }
+    function clearHighlight() {
+      const elements = document.querySelectorAll(".highlight");
+      elements.forEach(el => el.classList.remove("highlight"));
+    }
+  </script>
+</body>
+</html>
