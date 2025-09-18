@@ -4,6 +4,8 @@ from hashlib import sha3_224
 import fitz
 import json
 import math
+from glob import glob
+import os
 
 def segment_length(p1, p2):
     return math.hypot(p2[0] - p1[0], p2[1] - p1[1])
@@ -49,7 +51,7 @@ def find_arrow_triplets(segments):
     print(f"triplets: {len(triplets)}")
     return triplets
 
-def draw_arrows(arrows):
+def draw_arrows(arrows, fname):
     import matplotlib.pyplot as plt
 
     fig = plt.figure(figsize=(9, 6))
@@ -60,10 +62,11 @@ def draw_arrows(arrows):
         plt.plot([s1["p1"][0], s1["p2"][0]], [s1["p1"][1], s1["p2"][1]], color="red")
         plt.plot([s2["p1"][0], s2["p2"][0]], [s2["p1"][1], s2["p2"][1]], color="red")
         plt.plot([iseg["p1"][0], iseg["p2"][0]], [iseg["p1"][1], iseg["p2"][1]], color="green")
-    plt.show()
+    plt.savefig(fname)
+    plt.close()
 
 
-files = ["K1-K0101_REV9_v9.pdf"]
+files = glob("*REV9_v9.pdf")
 output_json = "text_from_pdf.json"
 arrows_json = "arrows_from_pdf.json"
 
@@ -88,27 +91,31 @@ def sk_cluster(blocks):
             #print(f"({b['x0']}, {b['y0']}) → {b['text'].strip()}")
             pass
 
-lines = []
-types = []
-pdf = fitz.open(files[0])
-for page in pdf:
-    blocks = page.get_text("blocks")
-    drawings = page.get_drawings()
-    for obj in drawings:
-        items = obj["items"]
-        for item in items:
-            if item[0] not in types:
-                types.append(item[0])
-            if (item[0] == 'l'):
-                # pdf は [(v1,h1), (v2,h2)] = [(y1,x1), (y2,x2)]
-                lines.append({"p1": [item[1][1], item[1][0]], "p2": [item[2][1], item[2][0]]})
-            #else: print(obj["items"])
-pdf.close()
-print(f"Types: {types}")
-arrows = find_arrow_triplets(lines)
+pdf_arrows = []
+for file in files:
+    lines = []
+    types = []
+    pdf = fitz.open(file)
+    for page in pdf:
+        blocks = page.get_text("blocks")
+        drawings = page.get_drawings()
+        for obj in drawings:
+            items = obj["items"]
+            for item in items:
+                if item[0] not in types:
+                    types.append(item[0])
+                if (item[0] == 'l'):
+                    # pdf は [(v1,h1), (v2,h2)] = [(y1,x1), (y2,x2)]
+                    lines.append({"p1": [item[1][1], item[1][0]], "p2": [item[2][1], item[2][0]]})
+                #else: print(obj["items"])
+    pdf.close()
+    print(f"Types: {types}")
+    arrows = find_arrow_triplets(lines)
+    png = os.path.basename(file)[:3]+"png"
+    draw_arrows(arrows, png)
+    pdf_arrows.append([os.path.basename(file), arrows])
 with open(arrows_json, "w", encoding='utf-8') as f:
     json.dump(arrows, f, ensure_ascii=False, indent=2)
-draw_arrows(arrows)
 
 # x座標（横方向）でソート → 同じxならy座標（縦方向）でソート
 sorted_blocks = sorted(blocks, key=lambda b: (b[1], -b[0]))
