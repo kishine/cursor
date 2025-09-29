@@ -1,0 +1,4 @@
+{
+    "python.jupyterServerType": "local",
+    "python.dataScience.jupyterServerURI": "http://localhost:8888"
+}

@@ -1,9 +1,11 @@
 import ezdxf
 import json
+from glob import glob
+import os
 
 def dxf_to_json(dxf_path, json_path):
     # DXFファイルを読み込む
-    doc = ezdxf.readfile("DXF\\"+dxf_path)
+    doc = ezdxf.readfile( dxf_path)
     msp = doc.modelspace()
 
     # データ構造を準備
@@ -30,4 +32,9 @@ def dxf_to_json(dxf_path, json_path):
 
 # 実行例
 if __name__ == "__main__":
-    dxf_to_json("K1-K0101_REV9.dxf", "dxf_entities.json")
+    #dxf_to_json("K1-K0101_REV9.dxf", "dxf_entities.json")
+    files = glob("DXF\\*.dxf")
+    for name in files:
+        output_jason_name = os.path.basename(name)[3:10] + "_entities.json"
+        print(output_jason_name)
+        dxf_to_json(name, output_jason_name)

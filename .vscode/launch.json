@@ -28,6 +28,17 @@
                 "--user-words", "user_words_jp.txt"
             ],
             "pythonPath": "C:\\Users\\A92018\\AppData\\Local\\anaconda3\\envs\\py310\\python.exe"
+        },
+        {
+            "name": "Run Jupyter Lab",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/launch_jupyter.py",
+            "console": "integratedTerminal",
+            "env": {
+                "PATH": "C:\\Users\\A92018\\AppData\\Local\\anaconda3\\envs\\py310\\Scripts;${env:PATH}"
+            }
         }
+
     ]
 }
